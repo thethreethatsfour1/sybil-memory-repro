@@ -1,0 +1,22 @@
+# Rights notice: sybil-memory-repro
+
+Copyright © 2026 Mathew Cesare Haines. All Rights Reserved, except as granted below.
+
+## Reproduction and verification permission
+
+So that the results in this repository can be checked by people who do not have to trust its author, any person
+may, free of charge and without asking:
+
+1. download, install and run the contents of this repository, and modify their own local copy, for the purpose of
+   reproducing, verifying, testing or trying to falsify the results it reports; and
+2. publish the outcome of that work, including the excerpts of this repository's code, data and output reasonably
+   needed to report it, with a reference to this repository.
+
+This permission does not extend to redistributing the software as a product or a service, incorporating it into
+other software, commercial use, or sublicensing. Forks on GitHub are permitted to the extent GitHub's Terms of
+Service provide for them. Any other licence, implementation right or collaboration requires a separate written
+agreement with Mathew Cesare Haines.
+
+Third-party components keep their own licences: tsx and its dependencies, installed by `npm ci`, are MIT-licensed.
+
+THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

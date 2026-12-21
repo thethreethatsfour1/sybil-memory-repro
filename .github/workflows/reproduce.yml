@@ -1,0 +1,28 @@
+name: reproduce
+# Re-runs every experiment from a clean checkout on GitHub's runners and checks each decision against the
+# published traces. The uploaded artifact holds the raw rows, the generated tables and CHECKS.json.
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ["22", "24"]
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm ci --no-audit --no-fund
+      - run: node scripts/reproduce.mjs ci-results
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reproduction-node${{ matrix.node }}
+          path: ci-results/

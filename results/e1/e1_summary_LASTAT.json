@@ -1,0 +1,196 @@
+{
+  "experiment": "E1_credit_vs_retrieval",
+  "module": "<outside-repo>/memoryCredit.LASTAT.ts",
+  "utc": "2026-12-21T10:05:00.617Z",
+  "seeds": 20,
+  "T": 400,
+  "eps": 0.1,
+  "k": 8,
+  "pBest": 0.8,
+  "pOther": 0.3,
+  "situations": [
+    "db locks under load at the house",
+    "db locks under load at the office",
+    "camera door times out at the house",
+    "camera door times out at the office",
+    "sms send fails from the house",
+    "sms send fails from the office",
+    "scanner frame drops at the house",
+    "scanner frame drops at the office"
+  ],
+  "scratch": "e1-credit-vs-retrieval-Ub5AYj",
+  "summary": {
+    "ORACLE": {
+      "n_seeds": 20,
+      "successRate": [
+        0.797125,
+        0.02401034590601134
+      ],
+      "greedyBestRate": [
+        1,
+        0
+      ],
+      "preGreedyBest": 1,
+      "postGreedyBest": 1,
+      "postDriftedGreedyBest": 1,
+      "finalPolicyCorrect": null,
+      "guardRefusals": {}
+    },
+    "NOMEM": {
+      "n_seeds": 20,
+      "successRate": [
+        0.5431250000000001,
+        0.04128586957199509
+      ],
+      "greedyBestRate": [
+        0.49212500000000003,
+        0.08628012441125159
+      ],
+      "preGreedyBest": 0.50575,
+      "postGreedyBest": 0.4784999999999999,
+      "postDriftedGreedyBest": 0.45863081762222124,
+      "finalPolicyCorrect": null,
+      "guardRefusals": {}
+    },
+    "RETR_EXACT": {
+      "n_seeds": 20,
+      "successRate": [
+        0.717375,
+        0.029950342674430114
+      ],
+      "greedyBestRate": [
+        0.8789999999999999,
+        0.03984674588840018
+      ],
+      "preGreedyBest": 0.8902500000000002,
+      "postGreedyBest": 0.86775,
+      "postDriftedGreedyBest": 0.7566955219866449,
+      "finalPolicyCorrect": null,
+      "guardRefusals": {}
+    },
+    "RETR_LEXICAL": {
+      "n_seeds": 20,
+      "successRate": [
+        0.697875,
+        0.026009550371475395
+      ],
+      "greedyBestRate": [
+        0.8338749999999999,
+        0.02834787423572022
+      ],
+      "preGreedyBest": 0.8,
+      "postGreedyBest": 0.86775,
+      "postDriftedGreedyBest": 0.7566955219866449,
+      "finalPolicyCorrect": null,
+      "guardRefusals": {}
+    },
+    "CREDIT_GREEDY": {
+      "n_seeds": 20,
+      "successRate": [
+        0.5437500000000001,
+        0.04546904672990535
+      ],
+      "greedyBestRate": [
+        0.49212500000000003,
+        0.08628012441125159
+      ],
+      "preGreedyBest": 0.50575,
+      "postGreedyBest": 0.4784999999999999,
+      "postDriftedGreedyBest": 0.45863081762222124,
+      "finalPolicyCorrect": 0.4875,
+      "guardRefusals": {
+        "single_action": 7840
+      }
+    },
+    "CREDIT": {
+      "n_seeds": 20,
+      "successRate": [
+        0.6218749999999998,
+        0.056311370030721536
+      ],
+      "greedyBestRate": [
+        0.6692500000000001,
+        0.08299532326710057
+      ],
+      "preGreedyBest": 0.6892499999999999,
+      "postGreedyBest": 0.6492500000000001,
+      "postDriftedGreedyBest": 0.38895820024117667,
+      "finalPolicyCorrect": 0.80625,
+      "guardRefusals": {
+        "single_action": 2858
+      }
+    },
+    "CREDIT_ABLATED": {
+      "n_seeds": 20,
+      "successRate": [
+        0.5431250000000001,
+        0.04128586957199509
+      ],
+      "greedyBestRate": [
+        0.49212500000000003,
+        0.08628012441125159
+      ],
+      "preGreedyBest": 0.50575,
+      "postGreedyBest": 0.4784999999999999,
+      "postDriftedGreedyBest": 0.45863081762222124,
+      "finalPolicyCorrect": 0.4875,
+      "guardRefusals": {}
+    },
+    "CREDIT_NULL": {
+      "n_seeds": 20,
+      "successRate": [
+        0.54775,
+        0.05215677278521383
+      ],
+      "greedyBestRate": [
+        0.49487499999999984,
+        0.0984834844556503
+      ],
+      "preGreedyBest": 0.503,
+      "postGreedyBest": 0.48674999999999996,
+      "postDriftedGreedyBest": 0.5084370258189096,
+      "finalPolicyCorrect": 0.50625,
+      "guardRefusals": {
+        "single_action": 2858
+      }
+    }
+  },
+  "tests": {
+    "CREDIT_vs_NOMEM_success": {
+      "meanDiff": 0.07874999999999999,
+      "p_two_sided": 0.0000057220458984375,
+      "permutations": 1048576
+    },
+    "CREDIT_vs_RETR_EXACT_success": {
+      "meanDiff": -0.09550000000000002,
+      "p_two_sided": 0.0000019073486328125,
+      "permutations": 1048576
+    },
+    "CREDIT_vs_RETR_LEXICAL_success": {
+      "meanDiff": -0.076,
+      "p_two_sided": 0.0000019073486328125,
+      "permutations": 1048576
+    },
+    "CREDIT_vs_RETR_EXACT_greedyBest": {
+      "meanDiff": -0.20975000000000002,
+      "p_two_sided": 0.0000019073486328125,
+      "permutations": 1048576
+    },
+    "CREDIT_NULL_vs_NOMEM_success": {
+      "meanDiff": 0.004624999999999993,
+      "p_two_sided": 0.6688804626464844,
+      "permutations": 1048576
+    },
+    "CREDIT_ABLATED_vs_NOMEM_success": {
+      "meanDiff": 0,
+      "p_two_sided": 1,
+      "permutations": 1048576
+    }
+  },
+  "freshProcess": {
+    "agree": 160,
+    "total": 160,
+    "distinctChildPids": 20,
+    "parentPid": 3201255
+  }
+}

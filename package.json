@@ -1,0 +1,18 @@
+{
+  "name": "sybil-memory-repro",
+  "private": true,
+  "description": "Reproducibility capsule: a learned action gate across fresh processes (E2/E3) and a preserved negative result (E1).",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "reproduce": "node scripts/reproduce.mjs",
+    "e2": "node experiments/e2_recovery_horizon.mjs",
+    "e3": "node experiments/e3_causal_arms.mjs",
+    "e1": "node experiments/e1_credit_vs_retrieval.mjs"
+  },
+  "dependencies": {
+    "tsx": "4.21.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "note": "Digests of normalized decision traces (analysis/normalize.mjs) and of E1 rows minus scratch path and child pid (analysis/e1_digest.mjs).",
+  "e2_trace_sha256": "1a0529e041a79cb7e288f43336e05b798ecbbcc2a994912c1131d909639ec141",
+  "e2_source": "equivalence/private_engine/e2_rows.bash_runner.jsonl (full private engine, original bash runner)",
+  "e3_trace_sha256": "77bae08edb9529bcb0d2d7d15141392f915475fb45f4fe99af1a3f624d040aef",
+  "e3_source": "equivalence/private_engine/e3_rows.node_runner.jsonl (full private engine, this repo's runner)",
+  "e1_rows_sha256": {
+    "DEPLOYED": "97cb2d85c28482ec6ea4b3d87a9088ab61458830e61e1a6e238e9fd14f2b5e03",
+    "LASTAT": "76aec41ae70973caa6bac4cac87137441e1920a70094bd9516c21864fc211fd5",
+    "NOGUARD": "13706ad0a0af80b2a907b5dfd9b8e31b3586b839318e34f84a4c04518b028840",
+    "DECAY": "6a0825519633efa55000ae3be82d7db0542a580e9ebf3587bb2f83ea5b176749",
+    "DECAY_NOGUARD": "6011618d05dcf77bf5348e0227dba66a22a2fbd13358cac5769767ebf9e47c63"
+  },
+  "e1_sources": {
+    "DEPLOYED": "equivalence/private_engine/e1_rows.deployed_dist.jsonl (deployed compiled module, run inside the production container)",
+    "variants": "capsule reference run on the publishing host (results/e1/)"
+  }
+}

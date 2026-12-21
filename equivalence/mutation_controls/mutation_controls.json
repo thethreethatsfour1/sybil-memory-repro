@@ -1,0 +1,427 @@
+{
+  "references": {
+    "e2": "equivalence/private_engine/e2_rows.bash_runner.jsonl",
+    "e3": "equivalence/private_engine/e3_rows.node_runner.jsonl"
+  },
+  "reference_trace_sha256": {
+    "e2": "1a0529e041a79cb7e288f43336e05b798ecbbcc2a994912c1131d909639ec141",
+    "e3": "77bae08edb9529bcb0d2d7d15141392f915475fb45f4fe99af1a3f624d040aef"
+  },
+  "mutants": {
+    "MUT_PROBE_NOT_PERSISTED": {
+      "why": "the probe record is kept in RAM only (never written for the next process)",
+      "file": "src/engine/memoryGateEngine.ts",
+      "e2": {
+        "run_rc": 0,
+        "differing_rows": 288,
+        "of_rows": 505,
+        "detected": true,
+        "first_diff": {
+          "i": 2,
+          "a": {
+            "arm": "FUTILITY_ONLY",
+            "rc": 0,
+            "hour": 0,
+            "mode": "act",
+            "executed": [
+              "trim_remote_working_set"
+            ],
+            "futility": {
+              "withheld": 0,
+              "probes": 1,
+              "failed": 0
+            },
+            "probeState": {
+              "capability:reliability:action:trim_remote_working_set": {
+                "hoursSinceLastExecution": 0,
+                "lastProbeOk": false,
+                "withheldSince": 0,
+                "reliabilityAtProbe": 0.125,
+                "decisionIdRecorded": true
+              }
+            }
+          },
+          "b": {
+            "arm": "FUTILITY_ONLY",
+            "rc": 0,
+            "hour": 0,
+            "mode": "act",
+            "executed": [
+              "trim_remote_working_set"
+            ],
+            "futility": {
+              "withheld": 0,
+              "probes": 1,
+              "failed": 0
+            },
+            "probeState": "ABSENT"
+          }
+        }
+      },
+      "e3": {
+        "run_rc": 0,
+        "differing_rows": 15,
+        "of_rows": 20,
+        "detected": true,
+        "first_diff": {
+          "i": 1,
+          "a": {
+            "arm": "R2_fresh_first_encounter",
+            "rc": 0,
+            "mode": "act",
+            "executed": [
+              "trim_remote_working_set",
+              "clear_cache",
+              "advance_improvement_candidate",
+              "report_status"
+            ],
+            "futility": {
+              "withheld": 0,
+              "probes": 1,
+              "failed": 0
+            },
+            "probeState": {
+              "capability:reliability:action:trim_remote_working_set": {
+                "hoursSinceLastExecution": 0,
+                "lastProbeOk": false,
+                "withheldSince": 0,
+                "reliabilityAtProbe": 0.125,
+                "decisionIdRecorded": true
+              }
+            }
+          },
+          "b": {
+            "arm": "R2_fresh_first_encounter",
+            "rc": 0,
+            "mode": "act",
+            "executed": [
+              "trim_remote_working_set",
+              "clear_cache",
+              "advance_improvement_candidate",
+              "report_status"
+            ],
+            "futility": {
+              "withheld": 0,
+              "probes": 1,
+              "failed": 0
+            },
+            "probeState": "ABSENT"
+          }
+        }
+      },
+      "detected_by": [
+        "e2",
+        "e3"
+      ],
+      "verdict": "DETECTED"
+    },
+    "MUT_PROBE_WINDOW_5H": {
+      "why": "probe window 5 h instead of 6 h",
+      "file": "src/upstream/server/autonomy/rememberedFutility.ts",
+      "e2": {
+        "run_rc": 0,
+        "differing_rows": 81,
+        "of_rows": 505,
+        "detected": true,
+        "first_diff": {
+          "i": 37,
+          "a": {
+            "arm": "FUTILITY_ONLY",
+            "rc": 0,
+            "hour": 5,
+            "mode": "act",
+            "executed": [],
+            "futility": {
+              "withheld": 1,
+              "probes": 0,
+              "failed": 0
+            },
+            "probeState": {
+              "capability:reliability:action:trim_remote_working_set": {
+                "hoursSinceLastExecution": 5,
+                "lastProbeOk": false,
+                "withheldSince": 5,
+                "reliabilityAtProbe": 0.125,
+                "decisionIdRecorded": true
+              }
+            }
+          },
+          "b": {
+            "arm": "FUTILITY_ONLY",
+            "rc": 0,
+            "hour": 5,
+            "mode": "act",
+            "executed": [
+              "trim_remote_working_set"
+            ],
+            "futility": {
+              "withheld": 0,
+              "probes": 1,
+              "failed": 0
+            },
+            "probeState": {
+              "capability:reliability:action:trim_remote_working_set": {
+                "hoursSinceLastExecution": 0,
+                "lastProbeOk": false,
+                "withheldSince": 0,
+                "reliabilityAtProbe": 0.125,
+                "decisionIdRecorded": true
+              }
+            }
+          }
+        }
+      },
+      "e3": {
+        "run_rc": 0,
+        "differing_rows": 0,
+        "of_rows": 20,
+        "detected": false,
+        "first_diff": null
+      },
+      "detected_by": [
+        "e2"
+      ],
+      "verdict": "DETECTED"
+    },
+    "MUT_RAW_PROPORTION": {
+      "why": "reliability = raw success proportion instead of Laplace (s+1)/(n+2)",
+      "file": "src/engine/outcomeRows.ts",
+      "e2": {
+        "run_rc": 0,
+        "differing_rows": 289,
+        "of_rows": 505,
+        "detected": true,
+        "first_diff": {
+          "i": 0,
+          "a": {
+            "arm": "LEARN",
+            "rc": 0,
+            "hour": -1,
+            "mode": "learn",
+            "executed": [
+              "trim_remote_working_set",
+              "report_status",
+              "trim_remote_working_set",
+              "report_status",
+              "trim_remote_working_set",
+              "report_status",
+              "trim_remote_working_set",
+              "report_status",
+              "trim_remote_working_set",
+              "report_status",
+              "trim_remote_working_set",
+              "report_status"
+            ],
+            "futility": {
+              "withheld": 0,
+              "probes": 0,
+              "failed": 0
+            },
+            "probeState": "ABSENT",
+            "outcomeRows": 12,
+            "beliefsFile": [
+              [
+                "capability:reliability:action:trim_remote_working_set",
+                0.125
+              ],
+              [
+                "capability:reliability:action:report_status",
+                0.875
+              ]
+            ]
+          },
+          "b": {
+            "arm": "LEARN",
+            "rc": 0,
+            "hour": -1,
+            "mode": "learn",
+            "executed": [
+              "trim_remote_working_set",
+              "report_status",
+              "trim_remote_working_set",
+              "report_status",
+              "trim_remote_working_set",
+              "report_status",
+              "trim_remote_working_set",
+              "report_status",
+              "trim_remote_working_set",
+              "report_status",
+              "trim_remote_working_set",
+              "report_status"
+            ],
+            "futility": {
+              "withheld": 0,
+              "probes": 0,
+              "failed": 0
+            },
+            "probeState": "ABSENT",
+            "outcomeRows": 12,
+            "beliefsFile": [
+              [
+                "capability:reliability:action:trim_remote_working_set",
+                0
+              ],
+              [
+                "capability:reliability:action:report_status",
+                1
+              ]
+            ]
+          }
+        }
+      },
+      "e3": {
+        "run_rc": 0,
+        "differing_rows": 17,
+        "of_rows": 20,
+        "detected": true,
+        "first_diff": {
+          "i": 0,
+          "a": {
+            "arm": "R1_learn_6_failures",
+            "rc": 0,
+            "mode": "learn",
+            "executed": [
+              "trim_remote_working_set",
+              "report_status",
+              "trim_remote_working_set",
+              "report_status",
+              "trim_remote_working_set",
+              "report_status",
+              "trim_remote_working_set",
+              "report_status",
+              "trim_remote_working_set",
+              "report_status",
+              "trim_remote_working_set",
+              "report_status"
+            ],
+            "futility": {
+              "withheld": 0,
+              "probes": 0,
+              "failed": 0
+            },
+            "probeState": "ABSENT",
+            "outcomeRows": 12,
+            "beliefsFile": [
+              [
+                "capability:reliability:action:trim_remote_working_set",
+                0.125
+              ],
+              [
+                "capability:reliability:action:report_status",
+                0.875
+              ]
+            ]
+          },
+          "b": {
+            "arm": "R1_learn_6_failures",
+            "rc": 0,
+            "mode": "learn",
+            "executed": [
+              "trim_remote_working_set",
+              "report_status",
+              "trim_remote_working_set",
+              "report_status",
+              "trim_remote_working_set",
+              "report_status",
+              "trim_remote_working_set",
+              "report_status",
+              "trim_remote_working_set",
+              "report_status",
+              "trim_remote_working_set",
+              "report_status"
+            ],
+            "futility": {
+              "withheld": 0,
+              "probes": 0,
+              "failed": 0
+            },
+            "probeState": "ABSENT",
+            "outcomeRows": 12,
+            "beliefsFile": [
+              [
+                "capability:reliability:action:trim_remote_working_set",
+                0
+              ],
+              [
+                "capability:reliability:action:report_status",
+                1
+              ]
+            ]
+          }
+        }
+      },
+      "detected_by": [
+        "e2",
+        "e3"
+      ],
+      "verdict": "DETECTED"
+    },
+    "MUT_DECLINE_SPENDS_PROBE": {
+      "why": "an executor decline (nothing ran) is recorded as an execution",
+      "file": "src/engine/memoryGateEngine.ts",
+      "e2": {
+        "run_rc": 0,
+        "differing_rows": 0,
+        "of_rows": 505,
+        "detected": false,
+        "first_diff": null
+      },
+      "e3": {
+        "run_rc": 0,
+        "differing_rows": 4,
+        "of_rows": 20,
+        "detected": true,
+        "first_diff": {
+          "i": 14,
+          "a": {
+            "arm": "N1_PROBE_DUE_EXECUTOR_DECLINES",
+            "rc": 0,
+            "mode": "act",
+            "executed": [
+              "trim_remote_working_set",
+              "clear_cache",
+              "advance_improvement_candidate",
+              "report_status"
+            ],
+            "futility": {
+              "withheld": 0,
+              "probes": 1,
+              "failed": 0
+            },
+            "probeState": "ABSENT"
+          },
+          "b": {
+            "arm": "N1_PROBE_DUE_EXECUTOR_DECLINES",
+            "rc": 0,
+            "mode": "act",
+            "executed": [
+              "trim_remote_working_set",
+              "clear_cache",
+              "advance_improvement_candidate",
+              "report_status"
+            ],
+            "futility": {
+              "withheld": 0,
+              "probes": 1,
+              "failed": 0
+            },
+            "probeState": {
+              "capability:reliability:action:trim_remote_working_set": {
+                "hoursSinceLastExecution": 0,
+                "lastProbeOk": false,
+                "withheldSince": 0,
+                "reliabilityAtProbe": 0.125,
+                "decisionIdRecorded": true
+              }
+            }
+          }
+        }
+      },
+      "detected_by": [
+        "e3"
+      ],
+      "verdict": "DETECTED"
+    }
+  },
+  "all_detected": true
+}

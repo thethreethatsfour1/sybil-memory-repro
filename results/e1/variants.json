@@ -1,0 +1,17 @@
+{
+  "source_sha256": "ceaa93277c535f5176ffa019d8dd30b6893dd77dc9953a55c39fffa294afdcf8",
+  "variants": {
+    "LASTAT": {
+      "sha256_before_import_rewrite": "49e6b1708c50191d792c7a6101d1eab7ce763770a309e9cd2a4252a0f21a436d"
+    },
+    "NOGUARD": {
+      "sha256_before_import_rewrite": "b55235dfb42ac80056366eeb18a406e95c634045926c6f69b53fec3530ccef92"
+    },
+    "DECAY": {
+      "sha256_before_import_rewrite": "6326b72035227ad0e1b9bb884e90157fc1089ab4fa27af2c93328c4709fff0f7"
+    },
+    "DECAY_NOGUARD": {
+      "sha256_before_import_rewrite": "d7bb4207678111fda3b55b81db75f9bbabecd606cd61165c5d8800d755e25d8c"
+    }
+  }
+}

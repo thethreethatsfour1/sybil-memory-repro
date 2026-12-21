@@ -1,0 +1,9 @@
+{
+  "experiment": "E2_recovery_horizon",
+  "hours": 72,
+  "engine": "capsule",
+  "harness": "harness/harness.ts",
+  "scratch_dir": "memcausal_e2_GychfV",
+  "node": "v24.13.0",
+  "finished_utc": "2026-12-21T10:08:29.409Z"
+}

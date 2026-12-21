@@ -1,0 +1,10 @@
+{
+  "what": "The private engine's own resolveScope(category, action, risk), imported from server/autonomy/autonomyEngine.ts at commit 558102dc5556 and called for the four actions these experiments offer.",
+  "measured_utc": "2026-12-21T09:44Z",
+  "result": [
+    {"category":"repair","action":"trim_remote_working_set","risk":"low","scope":"autonomous"},
+    {"category":"repair","action":"clear_cache","risk":"low","scope":"autonomous"},
+    {"category":"optimize","action":"advance_improvement_candidate","risk":"low","scope":"autonomous"},
+    {"category":"meta_coordination","action":"report_status","risk":"low","scope":"autonomous"}
+  ]
+}

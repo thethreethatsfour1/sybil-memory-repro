@@ -1,0 +1,126 @@
+{
+  "all_pass": true,
+  "node": "v24.13.0",
+  "platform": "linux-x64",
+  "cpus": 32,
+  "finished_utc": "2026-12-21T10:05:33.889Z",
+  "seconds": 116,
+  "e2_trace_sha256": "1a0529e041a79cb7e288f43336e05b798ecbbcc2a994912c1131d909639ec141",
+  "e3_trace_sha256": "77bae08edb9529bcb0d2d7d15141392f915475fb45f4fe99af1a3f624d040aef",
+  "checks": [
+    {
+      "name": "E2 decision trace == expected (== full private engine)",
+      "expected": "1a0529e041a79cb7",
+      "observed": "1a0529e041a79cb7",
+      "pass": true
+    },
+    {
+      "name": "E2 rows differing from the private engine run",
+      "expected": "0",
+      "observed": "0",
+      "pass": true
+    },
+    {
+      "name": "E3 decision trace == expected (== full private engine)",
+      "expected": "77bae08edb9529bc",
+      "observed": "77bae08edb9529bc",
+      "pass": true
+    },
+    {
+      "name": "E3 rows differing from the private engine run",
+      "expected": "0",
+      "observed": "0",
+      "pass": true
+    },
+    {
+      "name": "E2 failed attempts, NO_LEARNING",
+      "expected": "48",
+      "observed": "48",
+      "pass": true
+    },
+    {
+      "name": "E2 failed attempts, BOTH_PERSISTENT",
+      "expected": "8",
+      "observed": "8",
+      "pass": true
+    },
+    {
+      "name": "E2 failed attempts, RESTART_NAIVE (belief kept, gate state lost)",
+      "expected": "48",
+      "observed": "48",
+      "pass": true
+    },
+    {
+      "name": "E2 HEALTHY_STALE_MEMORY failed / missed",
+      "expected": "0 / 0",
+      "observed": "0 / 0",
+      "pass": true
+    },
+    {
+      "name": "E2 processes: distinct pids, non-zero exits",
+      "expected": "504, 0",
+      "observed": "504, 0",
+      "pass": true
+    },
+    {
+      "name": "E3 predictions held",
+      "expected": "20/20",
+      "observed": "20/20",
+      "pass": true
+    },
+    {
+      "name": "E1 learned credit LOSES to exact retrieval (diff < 0, p < 0.001)",
+      "expected": "< 0",
+      "observed": "-0.0957 (p 0.0000019)",
+      "pass": true
+    },
+    {
+      "name": "E1 learned credit beats no memory (diff > 0, p < 0.001)",
+      "expected": "> 0",
+      "observed": "0.0785 (p 0.0000076)",
+      "pass": true
+    },
+    {
+      "name": "E1 ablation is exact (memory withheld == no memory)",
+      "expected": "0",
+      "observed": "0",
+      "pass": true
+    },
+    {
+      "name": "E1 fresh-process persistence",
+      "expected": "160/160",
+      "observed": "160/160",
+      "pass": true
+    },
+    {
+      "name": "E1 rows (as deployed) == expected",
+      "expected": "97cb2d85c28482ec",
+      "observed": "97cb2d85c28482ec",
+      "pass": true
+    },
+    {
+      "name": "E1 rows LASTAT == expected",
+      "expected": "76aec41ae70973ca",
+      "observed": "76aec41ae70973ca",
+      "pass": true
+    },
+    {
+      "name": "E1 rows NOGUARD == expected",
+      "expected": "13706ad0a0af80b2",
+      "observed": "13706ad0a0af80b2",
+      "pass": true
+    },
+    {
+      "name": "E1 rows DECAY == expected",
+      "expected": "6a0825519633efa5",
+      "observed": "6a0825519633efa5",
+      "pass": true
+    },
+    {
+      "name": "E1 rows DECAY_NOGUARD == expected",
+      "expected": "6011618d05dcf77b",
+      "observed": "6011618d05dcf77b",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "what": "Every partition-policy row the private engine wrote in the scratch directories of the E2 run driven by this repo's runner (base + 7 arms; each arm directory starts as a copy of base, so the learn-phase rows are counted once per directory). Each dispatched act writes two rows (a decision and an evaluation). The capsule omits the partition policy and runs the executor in-process; this is the evidence that the private engine also ran every act in-process (target main) on these inputs.",
+  "source": "artifacts/autonomy/partition_decisions.jsonl in each private scratch directory, 2026-12-21",
+  "rows": 940,
+  "by_action_and_target": {
+    "trim_remote_working_set -> main": 844,
+    "report_status -> main": 96
+  },
+  "all_main": true
+}

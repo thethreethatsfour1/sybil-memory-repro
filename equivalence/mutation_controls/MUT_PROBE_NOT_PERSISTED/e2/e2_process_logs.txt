@@ -1,0 +1,1013 @@
+=== arm=LEARN hour=-1 mode=learn rc=0
+MEMCAUSAL_RESULT {"mode":"learn","label":"6","pid":3300881,"at":"2026-12-21T10:05:38.831Z","engine":"capsule","executed":["trim_remote_working_set","report_status","trim_remote_working_set","report_status","trim_remote_working_set","report_status","trim_remote_working_set","report_status","trim_remote_working_set","report_status","trim_remote_working_set","report_status"],"outcomeRows":12,"beliefsFile":[["capability:reliability:action:trim_remote_working_set",0.125],["capability:reliability:action:report_status",0.875]],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+MEMORY_ABLATED dropped belief 1 value_record true
+learned beliefs.json sha256=94378975bc42d89bc0b45315e8212c3a8268c979a0b2d6eda934e319951f01a3
+learned value_outcomes.json sha256=16742952107deb86720db2303ea9da6fe839ee4ae9933fae483b48d0ccaea02d
+=== arm=NO_LEARNING hour=0 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3301515,"at":"2026-12-21T10:05:39.020Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=0 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3301740,"at":"2026-12-21T10:05:39.155Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=0 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3301974,"at":"2026-12-21T10:05:39.280Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=0 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3302191,"at":"2026-12-21T10:05:39.403Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=0 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3302433,"at":"2026-12-21T10:05:39.536Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=0 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3302631,"at":"2026-12-21T10:05:39.664Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=0 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3302839,"at":"2026-12-21T10:05:39.795Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=1 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3303131,"at":"2026-12-21T10:05:39.930Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=1 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3303399,"at":"2026-12-21T10:05:40.058Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=1 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3303600,"at":"2026-12-21T10:05:40.205Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=1 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3303830,"at":"2026-12-21T10:05:40.360Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=1 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3304044,"at":"2026-12-21T10:05:40.512Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=1 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3304308,"at":"2026-12-21T10:05:40.759Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=1 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3304829,"at":"2026-12-21T10:05:40.941Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=2 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3305206,"at":"2026-12-21T10:05:41.161Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=2 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3305919,"at":"2026-12-21T10:05:41.354Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=2 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3306255,"at":"2026-12-21T10:05:41.495Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=2 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3306579,"at":"2026-12-21T10:05:41.681Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=2 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3307134,"at":"2026-12-21T10:05:41.819Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=2 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3307470,"at":"2026-12-21T10:05:41.970Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=2 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3307884,"at":"2026-12-21T10:05:42.116Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=3 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3308288,"at":"2026-12-21T10:05:42.264Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=3 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3308695,"at":"2026-12-21T10:05:42.398Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=3 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3309105,"at":"2026-12-21T10:05:42.545Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=3 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3309478,"at":"2026-12-21T10:05:42.739Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=3 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3310035,"at":"2026-12-21T10:05:42.900Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=3 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3310471,"at":"2026-12-21T10:05:43.048Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=3 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3310796,"at":"2026-12-21T10:05:43.303Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=4 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3311536,"at":"2026-12-21T10:05:43.507Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=4 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3312027,"at":"2026-12-21T10:05:43.649Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=4 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3312427,"at":"2026-12-21T10:05:43.787Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=4 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3312748,"at":"2026-12-21T10:05:44.020Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=4 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3313546,"at":"2026-12-21T10:05:44.199Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=4 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3313946,"at":"2026-12-21T10:05:44.351Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=4 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3314309,"at":"2026-12-21T10:05:44.503Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=5 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3314715,"at":"2026-12-21T10:05:44.645Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=5 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3315152,"at":"2026-12-21T10:05:44.789Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=5 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3315576,"at":"2026-12-21T10:05:44.963Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=5 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3316069,"at":"2026-12-21T10:05:45.123Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=5 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3316492,"at":"2026-12-21T10:05:45.346Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=5 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3317008,"at":"2026-12-21T10:05:45.536Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=5 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3317402,"at":"2026-12-21T10:05:45.779Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=6 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3318019,"at":"2026-12-21T10:05:45.932Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=6 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3318384,"at":"2026-12-21T10:05:46.167Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=6 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3318862,"at":"2026-12-21T10:05:46.401Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=6 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3319345,"at":"2026-12-21T10:05:46.548Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=6 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3319704,"at":"2026-12-21T10:05:46.779Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=6 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3320308,"at":"2026-12-21T10:05:47.009Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=6 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3320971,"at":"2026-12-21T10:05:47.266Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=7 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3321677,"at":"2026-12-21T10:05:47.573Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=7 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3322530,"at":"2026-12-21T10:05:47.780Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=7 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3323088,"at":"2026-12-21T10:05:47.932Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=7 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3323563,"at":"2026-12-21T10:05:48.113Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=7 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3324114,"at":"2026-12-21T10:05:48.395Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=7 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3324860,"at":"2026-12-21T10:05:48.641Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=7 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3325612,"at":"2026-12-21T10:05:48.797Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=8 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3326051,"at":"2026-12-21T10:05:48.998Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=8 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3326646,"at":"2026-12-21T10:05:49.228Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=8 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3327112,"at":"2026-12-21T10:05:49.407Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=8 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3327598,"at":"2026-12-21T10:05:49.615Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=8 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3328292,"at":"2026-12-21T10:05:49.824Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=8 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3328858,"at":"2026-12-21T10:05:50.007Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=8 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3329459,"at":"2026-12-21T10:05:50.295Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=9 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3330223,"at":"2026-12-21T10:05:50.473Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=9 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3330725,"at":"2026-12-21T10:05:50.774Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=9 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3331555,"at":"2026-12-21T10:05:51.056Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=9 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3332358,"at":"2026-12-21T10:05:51.308Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=9 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3333155,"at":"2026-12-21T10:05:51.493Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=9 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3333573,"at":"2026-12-21T10:05:51.731Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=9 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3334258,"at":"2026-12-21T10:05:51.880Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=10 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3334728,"at":"2026-12-21T10:05:52.045Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=10 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3335222,"at":"2026-12-21T10:05:52.200Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=10 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3335768,"at":"2026-12-21T10:05:52.404Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=10 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3336701,"at":"2026-12-21T10:05:52.564Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=10 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3337262,"at":"2026-12-21T10:05:52.708Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=10 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3337837,"at":"2026-12-21T10:05:52.864Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=10 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3338341,"at":"2026-12-21T10:05:53.129Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=11 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3339432,"at":"2026-12-21T10:05:53.320Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=11 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3340002,"at":"2026-12-21T10:05:53.467Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=11 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3340569,"at":"2026-12-21T10:05:53.627Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=11 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3341249,"at":"2026-12-21T10:05:53.804Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=11 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3341921,"at":"2026-12-21T10:05:53.968Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=11 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3342586,"at":"2026-12-21T10:05:54.242Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=11 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3343583,"at":"2026-12-21T10:05:54.404Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=12 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3344055,"at":"2026-12-21T10:05:54.546Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=12 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3344581,"at":"2026-12-21T10:05:54.735Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=12 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3345190,"at":"2026-12-21T10:05:54.878Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=12 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3345603,"at":"2026-12-21T10:05:55.048Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=12 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3346183,"at":"2026-12-21T10:05:55.201Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=12 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3346592,"at":"2026-12-21T10:05:55.349Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=12 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3347101,"at":"2026-12-21T10:05:55.511Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=13 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3347662,"at":"2026-12-21T10:05:55.706Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=13 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3348290,"at":"2026-12-21T10:05:55.940Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=13 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3349078,"at":"2026-12-21T10:05:56.118Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=13 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3349633,"at":"2026-12-21T10:05:56.325Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=13 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3350322,"at":"2026-12-21T10:05:56.523Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=13 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3350918,"at":"2026-12-21T10:05:56.691Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=13 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3351601,"at":"2026-12-21T10:05:56.858Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=14 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3352038,"at":"2026-12-21T10:05:57.034Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=14 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3352561,"at":"2026-12-21T10:05:57.298Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=14 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3353322,"at":"2026-12-21T10:05:57.456Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=14 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3353638,"at":"2026-12-21T10:05:57.598Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=14 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3354043,"at":"2026-12-21T10:05:57.803Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=14 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3354512,"at":"2026-12-21T10:05:58.100Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=14 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3355381,"at":"2026-12-21T10:05:58.281Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=15 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3355802,"at":"2026-12-21T10:05:58.422Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=15 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3356119,"at":"2026-12-21T10:05:58.559Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=15 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3356406,"at":"2026-12-21T10:05:58.805Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=15 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3357076,"at":"2026-12-21T10:05:58.949Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=15 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3357497,"at":"2026-12-21T10:05:59.106Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=15 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3357879,"at":"2026-12-21T10:05:59.295Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=15 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3358463,"at":"2026-12-21T10:05:59.596Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=16 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3359465,"at":"2026-12-21T10:05:59.817Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=16 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3360046,"at":"2026-12-21T10:05:59.990Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=16 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3360514,"at":"2026-12-21T10:06:00.141Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=16 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3360946,"at":"2026-12-21T10:06:00.333Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=16 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3361465,"at":"2026-12-21T10:06:00.481Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=16 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3361795,"at":"2026-12-21T10:06:00.736Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=16 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3362499,"at":"2026-12-21T10:06:00.949Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=17 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3362899,"at":"2026-12-21T10:06:01.229Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=17 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3363607,"at":"2026-12-21T10:06:01.442Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=17 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3363915,"at":"2026-12-21T10:06:01.626Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=17 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3364194,"at":"2026-12-21T10:06:01.867Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=17 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3364889,"at":"2026-12-21T10:06:02.048Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=17 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3365127,"at":"2026-12-21T10:06:02.265Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=17 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3365503,"at":"2026-12-21T10:06:02.417Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=18 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3365723,"at":"2026-12-21T10:06:02.584Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=18 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3365973,"at":"2026-12-21T10:06:02.800Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=18 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3366283,"at":"2026-12-21T10:06:03.087Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=18 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3366725,"at":"2026-12-21T10:06:03.350Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=18 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3367167,"at":"2026-12-21T10:06:03.568Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=18 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3367542,"at":"2026-12-21T10:06:03.790Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=18 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3367950,"at":"2026-12-21T10:06:04.025Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=19 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3368352,"at":"2026-12-21T10:06:04.220Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=19 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3368667,"at":"2026-12-21T10:06:04.438Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=19 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3369037,"at":"2026-12-21T10:06:04.615Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=19 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3369266,"at":"2026-12-21T10:06:04.782Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=19 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3369515,"at":"2026-12-21T10:06:04.913Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=19 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3369746,"at":"2026-12-21T10:06:05.113Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=19 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3370116,"at":"2026-12-21T10:06:05.283Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=20 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3370311,"at":"2026-12-21T10:06:05.421Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=20 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3370545,"at":"2026-12-21T10:06:05.652Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=20 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3370900,"at":"2026-12-21T10:06:05.793Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=20 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3371106,"at":"2026-12-21T10:06:05.925Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=20 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3371351,"at":"2026-12-21T10:06:06.135Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=20 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3371693,"at":"2026-12-21T10:06:06.311Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=20 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3371991,"at":"2026-12-21T10:06:06.571Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=21 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3372450,"at":"2026-12-21T10:06:06.729Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=21 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3372669,"at":"2026-12-21T10:06:06.856Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=21 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3372869,"at":"2026-12-21T10:06:06.999Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=21 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3373099,"at":"2026-12-21T10:06:07.149Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=21 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3373345,"at":"2026-12-21T10:06:07.386Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=21 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3373739,"at":"2026-12-21T10:06:07.585Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=21 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3374019,"at":"2026-12-21T10:06:07.736Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=22 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3374292,"at":"2026-12-21T10:06:07.920Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=22 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3374627,"at":"2026-12-21T10:06:08.053Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=22 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3374871,"at":"2026-12-21T10:06:08.192Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=22 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3375167,"at":"2026-12-21T10:06:08.327Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=22 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3375455,"at":"2026-12-21T10:06:08.460Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=22 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3375640,"at":"2026-12-21T10:06:08.686Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=22 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3376016,"at":"2026-12-21T10:06:08.833Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=23 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3376231,"at":"2026-12-21T10:06:09.049Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=23 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3376586,"at":"2026-12-21T10:06:09.357Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=23 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3376930,"at":"2026-12-21T10:06:09.667Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=23 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3377490,"at":"2026-12-21T10:06:10.010Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=23 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3378114,"at":"2026-12-21T10:06:10.183Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=23 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3378328,"at":"2026-12-21T10:06:10.350Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=23 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3378636,"at":"2026-12-21T10:06:10.525Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=24 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3378873,"at":"2026-12-21T10:06:10.669Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=24 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3379140,"at":"2026-12-21T10:06:10.811Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=24 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3379434,"at":"2026-12-21T10:06:10.953Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=24 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3379690,"at":"2026-12-21T10:06:11.087Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=24 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3379931,"at":"2026-12-21T10:06:11.322Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=24 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3380341,"at":"2026-12-21T10:06:11.489Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=24 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3380604,"at":"2026-12-21T10:06:11.627Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=25 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3380830,"at":"2026-12-21T10:06:11.790Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=25 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3381075,"at":"2026-12-21T10:06:11.976Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=25 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3381315,"at":"2026-12-21T10:06:12.161Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=25 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3381570,"at":"2026-12-21T10:06:12.346Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=25 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3381884,"at":"2026-12-21T10:06:12.532Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=25 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3382094,"at":"2026-12-21T10:06:12.688Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=25 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3382305,"at":"2026-12-21T10:06:12.886Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=26 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3382587,"at":"2026-12-21T10:06:13.128Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=26 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3382894,"at":"2026-12-21T10:06:13.391Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=26 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3383276,"at":"2026-12-21T10:06:13.579Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=26 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3383548,"at":"2026-12-21T10:06:13.710Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=26 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3383759,"at":"2026-12-21T10:06:13.867Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=26 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3384064,"at":"2026-12-21T10:06:14.041Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=26 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3384261,"at":"2026-12-21T10:06:14.224Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=27 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3384604,"at":"2026-12-21T10:06:14.447Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=27 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3384899,"at":"2026-12-21T10:06:14.634Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=27 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3385249,"at":"2026-12-21T10:06:14.935Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=27 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3385695,"at":"2026-12-21T10:06:15.121Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=27 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3386102,"at":"2026-12-21T10:06:15.343Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=27 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3386632,"at":"2026-12-21T10:06:15.581Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=27 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3387070,"at":"2026-12-21T10:06:15.804Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=28 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3387671,"at":"2026-12-21T10:06:15.989Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=28 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3388100,"at":"2026-12-21T10:06:16.293Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=28 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3388703,"at":"2026-12-21T10:06:16.623Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=28 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3389195,"at":"2026-12-21T10:06:16.848Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=28 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3389513,"at":"2026-12-21T10:06:17.084Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=28 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3389812,"at":"2026-12-21T10:06:17.368Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=28 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3390253,"at":"2026-12-21T10:06:17.524Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=29 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3390440,"at":"2026-12-21T10:06:17.675Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=29 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3390613,"at":"2026-12-21T10:06:17.898Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=29 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3390926,"at":"2026-12-21T10:06:18.049Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=29 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3391177,"at":"2026-12-21T10:06:18.217Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=29 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3391457,"at":"2026-12-21T10:06:18.388Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=29 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3391714,"at":"2026-12-21T10:06:18.649Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=29 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3392146,"at":"2026-12-21T10:06:18.859Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=30 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3392477,"at":"2026-12-21T10:06:18.995Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=30 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3392695,"at":"2026-12-21T10:06:19.154Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=30 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3392991,"at":"2026-12-21T10:06:19.309Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=30 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3393291,"at":"2026-12-21T10:06:19.469Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=30 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3393528,"at":"2026-12-21T10:06:19.716Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=30 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3393945,"at":"2026-12-21T10:06:19.945Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=30 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3394355,"at":"2026-12-21T10:06:20.108Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=31 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3394577,"at":"2026-12-21T10:06:20.316Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=31 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3394948,"at":"2026-12-21T10:06:20.476Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=31 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3395274,"at":"2026-12-21T10:06:20.630Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=31 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3395550,"at":"2026-12-21T10:06:20.833Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=31 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3395931,"at":"2026-12-21T10:06:21.006Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=31 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3396298,"at":"2026-12-21T10:06:21.161Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=31 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3396691,"at":"2026-12-21T10:06:21.348Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=32 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3397243,"at":"2026-12-21T10:06:21.531Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=32 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3397842,"at":"2026-12-21T10:06:21.681Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=32 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3398378,"at":"2026-12-21T10:06:21.856Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=32 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3398790,"at":"2026-12-21T10:06:22.009Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=32 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3399323,"at":"2026-12-21T10:06:22.164Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=32 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3399856,"at":"2026-12-21T10:06:22.373Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=32 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3400795,"at":"2026-12-21T10:06:22.613Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=33 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3401556,"at":"2026-12-21T10:06:22.765Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=33 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3402046,"at":"2026-12-21T10:06:22.916Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=33 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3402422,"at":"2026-12-21T10:06:23.078Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=33 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3402933,"at":"2026-12-21T10:06:23.237Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=33 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3403374,"at":"2026-12-21T10:06:23.503Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=33 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3404103,"at":"2026-12-21T10:06:23.678Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=33 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3404643,"at":"2026-12-21T10:06:23.907Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=34 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3405445,"at":"2026-12-21T10:06:24.144Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=34 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3406442,"at":"2026-12-21T10:06:24.398Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=34 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3407132,"at":"2026-12-21T10:06:24.621Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=34 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3407883,"at":"2026-12-21T10:06:24.902Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=34 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3408857,"at":"2026-12-21T10:06:25.098Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=34 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3409436,"at":"2026-12-21T10:06:25.300Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=34 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3410046,"at":"2026-12-21T10:06:25.462Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=35 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3410725,"at":"2026-12-21T10:06:25.616Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=35 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3411292,"at":"2026-12-21T10:06:25.763Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=35 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3411813,"at":"2026-12-21T10:06:25.930Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=35 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3412295,"at":"2026-12-21T10:06:26.102Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=35 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3412768,"at":"2026-12-21T10:06:26.238Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=35 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3413114,"at":"2026-12-21T10:06:26.384Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=35 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3413515,"at":"2026-12-21T10:06:26.526Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=36 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3413920,"at":"2026-12-21T10:06:26.682Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=36 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3414306,"at":"2026-12-21T10:06:26.836Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=36 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3414728,"at":"2026-12-21T10:06:27.003Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=36 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3415240,"at":"2026-12-21T10:06:27.147Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=36 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3415703,"at":"2026-12-21T10:06:27.308Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=36 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3416151,"at":"2026-12-21T10:06:27.470Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=36 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3416604,"at":"2026-12-21T10:06:27.601Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=37 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3416958,"at":"2026-12-21T10:06:27.756Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=37 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3417327,"at":"2026-12-21T10:06:27.896Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=37 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3417792,"at":"2026-12-21T10:06:28.136Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=37 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3418473,"at":"2026-12-21T10:06:28.356Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=37 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3419273,"at":"2026-12-21T10:06:28.547Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=37 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3419998,"at":"2026-12-21T10:06:28.767Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=37 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3420703,"at":"2026-12-21T10:06:28.976Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=38 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3421219,"at":"2026-12-21T10:06:29.173Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=38 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3421969,"at":"2026-12-21T10:06:29.399Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=38 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3422689,"at":"2026-12-21T10:06:29.626Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=38 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3423300,"at":"2026-12-21T10:06:29.819Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=38 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3423761,"at":"2026-12-21T10:06:30.010Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=38 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3424245,"at":"2026-12-21T10:06:30.204Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=38 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3424705,"at":"2026-12-21T10:06:30.440Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=39 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3425263,"at":"2026-12-21T10:06:30.655Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=39 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3425824,"at":"2026-12-21T10:06:30.835Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=39 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3426313,"at":"2026-12-21T10:06:31.033Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=39 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3426744,"at":"2026-12-21T10:06:31.263Z","engine":"capsule","executed":[],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=39 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3427112,"at":"2026-12-21T10:06:31.476Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=39 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3427570,"at":"2026-12-21T10:06:31.698Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=39 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3427958,"at":"2026-12-21T10:06:31.918Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=40 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3428357,"at":"2026-12-21T10:06:32.137Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=40 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3428718,"at":"2026-12-21T10:06:32.349Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=40 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3429155,"at":"2026-12-21T10:06:32.580Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=40 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3429567,"at":"2026-12-21T10:06:32.800Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=40 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3430005,"at":"2026-12-21T10:06:33.056Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=40 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3430366,"at":"2026-12-21T10:06:33.259Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=40 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3430720,"at":"2026-12-21T10:06:33.478Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=41 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3431178,"at":"2026-12-21T10:06:33.706Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=41 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3431769,"at":"2026-12-21T10:06:33.925Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=41 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3432148,"at":"2026-12-21T10:06:34.124Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=41 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3432519,"at":"2026-12-21T10:06:34.317Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=41 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3432896,"at":"2026-12-21T10:06:34.552Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=41 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3433296,"at":"2026-12-21T10:06:34.741Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=41 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3433596,"at":"2026-12-21T10:06:34.982Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=42 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3433939,"at":"2026-12-21T10:06:35.214Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=42 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3434309,"at":"2026-12-21T10:06:35.448Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=42 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3434726,"at":"2026-12-21T10:06:35.656Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=42 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3435085,"at":"2026-12-21T10:06:35.882Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=42 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3435466,"at":"2026-12-21T10:06:36.082Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=42 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3435813,"at":"2026-12-21T10:06:36.298Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=42 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3436137,"at":"2026-12-21T10:06:36.505Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=43 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3436479,"at":"2026-12-21T10:06:36.741Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=43 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3436850,"at":"2026-12-21T10:06:36.957Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=43 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3437349,"at":"2026-12-21T10:06:37.213Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=43 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3437821,"at":"2026-12-21T10:06:37.392Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=43 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3438196,"at":"2026-12-21T10:06:37.608Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=43 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3438600,"at":"2026-12-21T10:06:37.803Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=43 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3438971,"at":"2026-12-21T10:06:38.034Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=44 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3439388,"at":"2026-12-21T10:06:38.236Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=44 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3439815,"at":"2026-12-21T10:06:38.432Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=44 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3440225,"at":"2026-12-21T10:06:38.636Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=44 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3440626,"at":"2026-12-21T10:06:38.836Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=44 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3441085,"at":"2026-12-21T10:06:39.008Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=44 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3441467,"at":"2026-12-21T10:06:39.219Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=44 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3442000,"at":"2026-12-21T10:06:39.411Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=45 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3442438,"at":"2026-12-21T10:06:39.615Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=45 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3442827,"at":"2026-12-21T10:06:39.777Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=45 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3443183,"at":"2026-12-21T10:06:39.934Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=45 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3443534,"at":"2026-12-21T10:06:40.122Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=45 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3443951,"at":"2026-12-21T10:06:40.306Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=45 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3444332,"at":"2026-12-21T10:06:40.516Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=45 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3444799,"at":"2026-12-21T10:06:40.711Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=46 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3445225,"at":"2026-12-21T10:06:40.893Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=46 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3445664,"at":"2026-12-21T10:06:41.072Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=46 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3446049,"at":"2026-12-21T10:06:41.249Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=46 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3446421,"at":"2026-12-21T10:06:41.445Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=46 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3446856,"at":"2026-12-21T10:06:41.652Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=46 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3447298,"at":"2026-12-21T10:06:41.823Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=46 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3447659,"at":"2026-12-21T10:06:41.978Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=47 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3448006,"at":"2026-12-21T10:06:42.132Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=47 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3448356,"at":"2026-12-21T10:06:42.291Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=47 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3448764,"at":"2026-12-21T10:06:42.438Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=47 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3449125,"at":"2026-12-21T10:06:42.577Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=47 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3449493,"at":"2026-12-21T10:06:42.724Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=47 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3449872,"at":"2026-12-21T10:06:42.867Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=47 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3450267,"at":"2026-12-21T10:06:43.023Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=48 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3450716,"at":"2026-12-21T10:06:43.149Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=48 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3451084,"at":"2026-12-21T10:06:43.282Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=48 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3451459,"at":"2026-12-21T10:06:43.454Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=48 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3451931,"at":"2026-12-21T10:06:43.608Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=48 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3452360,"at":"2026-12-21T10:06:43.763Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=48 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3452774,"at":"2026-12-21T10:06:43.915Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=48 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3453175,"at":"2026-12-21T10:06:44.063Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=49 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3453583,"at":"2026-12-21T10:06:44.199Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=49 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3453938,"at":"2026-12-21T10:06:44.351Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=49 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3454365,"at":"2026-12-21T10:06:44.495Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=49 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3454813,"at":"2026-12-21T10:06:44.641Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=49 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3455361,"at":"2026-12-21T10:06:44.794Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=49 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3455759,"at":"2026-12-21T10:06:44.943Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=49 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3456151,"at":"2026-12-21T10:06:45.080Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=50 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3456520,"at":"2026-12-21T10:06:45.222Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=50 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3456943,"at":"2026-12-21T10:06:45.395Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=50 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3457412,"at":"2026-12-21T10:06:45.610Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=50 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3458003,"at":"2026-12-21T10:06:45.819Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=50 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3458525,"at":"2026-12-21T10:06:46.040Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=50 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3459089,"at":"2026-12-21T10:06:46.203Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=50 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3459522,"at":"2026-12-21T10:06:46.361Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=51 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3459953,"at":"2026-12-21T10:06:46.521Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=51 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3460346,"at":"2026-12-21T10:06:46.682Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=51 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3460730,"at":"2026-12-21T10:06:46.846Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=51 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3461165,"at":"2026-12-21T10:06:47.006Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=51 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3461612,"at":"2026-12-21T10:06:47.181Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=51 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3462068,"at":"2026-12-21T10:06:47.371Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=51 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3462370,"at":"2026-12-21T10:06:47.524Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=52 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3462587,"at":"2026-12-21T10:06:47.663Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=52 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3462796,"at":"2026-12-21T10:06:47.802Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=52 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3463025,"at":"2026-12-21T10:06:47.972Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=52 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3463290,"at":"2026-12-21T10:06:48.138Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=52 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3463538,"at":"2026-12-21T10:06:48.354Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=52 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3463834,"at":"2026-12-21T10:06:48.530Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=52 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3464087,"at":"2026-12-21T10:06:48.682Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=53 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3464308,"at":"2026-12-21T10:06:48.836Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=53 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3464527,"at":"2026-12-21T10:06:49.014Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=53 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3464847,"at":"2026-12-21T10:06:49.157Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=53 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3465086,"at":"2026-12-21T10:06:49.312Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=53 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3465369,"at":"2026-12-21T10:06:49.493Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=53 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3465815,"at":"2026-12-21T10:06:49.682Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=53 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3466212,"at":"2026-12-21T10:06:49.831Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=54 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3466550,"at":"2026-12-21T10:06:49.979Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=54 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3466892,"at":"2026-12-21T10:06:50.143Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=54 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3467277,"at":"2026-12-21T10:06:50.296Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=54 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3467605,"at":"2026-12-21T10:06:50.453Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=54 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3467994,"at":"2026-12-21T10:06:50.620Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=54 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3468476,"at":"2026-12-21T10:06:50.823Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=54 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3468902,"at":"2026-12-21T10:06:51.009Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=55 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3469302,"at":"2026-12-21T10:06:51.174Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=55 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3469680,"at":"2026-12-21T10:06:51.345Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=55 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3470078,"at":"2026-12-21T10:06:51.506Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=55 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3470430,"at":"2026-12-21T10:06:51.677Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=55 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3470834,"at":"2026-12-21T10:06:51.835Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=55 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3471214,"at":"2026-12-21T10:06:51.988Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=55 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3471603,"at":"2026-12-21T10:06:52.149Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=56 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3471972,"at":"2026-12-21T10:06:52.338Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=56 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3472487,"at":"2026-12-21T10:06:52.505Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=56 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3472878,"at":"2026-12-21T10:06:52.647Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=56 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3473164,"at":"2026-12-21T10:06:52.801Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=56 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3473425,"at":"2026-12-21T10:06:52.960Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=56 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3473716,"at":"2026-12-21T10:06:53.124Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=56 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3474027,"at":"2026-12-21T10:06:53.285Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=57 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3474402,"at":"2026-12-21T10:06:53.439Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=57 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3474732,"at":"2026-12-21T10:06:53.612Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=57 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3475041,"at":"2026-12-21T10:06:53.786Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=57 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3475292,"at":"2026-12-21T10:06:53.965Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=57 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3475537,"at":"2026-12-21T10:06:54.137Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=57 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3475815,"at":"2026-12-21T10:06:54.301Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=57 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3476168,"at":"2026-12-21T10:06:54.463Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=58 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3476497,"at":"2026-12-21T10:06:54.620Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=58 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3476832,"at":"2026-12-21T10:06:54.770Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=58 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3477113,"at":"2026-12-21T10:06:54.949Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=58 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3477414,"at":"2026-12-21T10:06:55.127Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=58 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3477683,"at":"2026-12-21T10:06:55.313Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=58 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3478055,"at":"2026-12-21T10:06:55.503Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=58 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3478566,"at":"2026-12-21T10:06:55.712Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=59 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3479089,"at":"2026-12-21T10:06:55.911Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=59 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3479436,"at":"2026-12-21T10:06:56.099Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=59 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3479743,"at":"2026-12-21T10:06:56.275Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=59 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3479983,"at":"2026-12-21T10:06:56.445Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=59 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3480210,"at":"2026-12-21T10:06:56.639Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=59 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3480468,"at":"2026-12-21T10:06:56.829Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=59 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3480707,"at":"2026-12-21T10:06:56.991Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=60 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3481012,"at":"2026-12-21T10:06:57.131Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=60 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3481282,"at":"2026-12-21T10:06:57.272Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=60 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3481517,"at":"2026-12-21T10:06:57.430Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=60 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3481801,"at":"2026-12-21T10:06:57.621Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=60 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3482107,"at":"2026-12-21T10:06:57.771Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=60 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3482374,"at":"2026-12-21T10:06:57.929Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=60 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3482632,"at":"2026-12-21T10:06:58.126Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=61 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3482871,"at":"2026-12-21T10:06:58.288Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=61 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3483154,"at":"2026-12-21T10:06:58.436Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=61 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3483396,"at":"2026-12-21T10:06:58.589Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=61 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3483655,"at":"2026-12-21T10:06:58.745Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=61 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3483889,"at":"2026-12-21T10:06:58.914Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=61 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3484141,"at":"2026-12-21T10:06:59.083Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=61 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3484419,"at":"2026-12-21T10:06:59.239Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=62 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3484682,"at":"2026-12-21T10:06:59.372Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=62 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3484887,"at":"2026-12-21T10:06:59.512Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=62 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3485150,"at":"2026-12-21T10:06:59.657Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=62 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3485414,"at":"2026-12-21T10:06:59.791Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=62 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3485651,"at":"2026-12-21T10:06:59.932Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=62 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3485879,"at":"2026-12-21T10:07:00.077Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=62 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3486125,"at":"2026-12-21T10:07:00.203Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=63 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3486338,"at":"2026-12-21T10:07:00.327Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=63 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3486562,"at":"2026-12-21T10:07:00.472Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=63 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3486795,"at":"2026-12-21T10:07:00.619Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=63 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3487012,"at":"2026-12-21T10:07:00.760Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=63 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3487208,"at":"2026-12-21T10:07:00.896Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=63 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3487424,"at":"2026-12-21T10:07:01.026Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=63 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3487640,"at":"2026-12-21T10:07:01.176Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=64 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3487873,"at":"2026-12-21T10:07:01.311Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=64 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3488098,"at":"2026-12-21T10:07:01.452Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=64 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3488320,"at":"2026-12-21T10:07:01.588Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=64 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3488558,"at":"2026-12-21T10:07:01.767Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=64 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3488849,"at":"2026-12-21T10:07:01.899Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=64 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3489083,"at":"2026-12-21T10:07:02.044Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=64 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3489346,"at":"2026-12-21T10:07:02.178Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=65 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3489601,"at":"2026-12-21T10:07:02.308Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=65 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3489817,"at":"2026-12-21T10:07:02.430Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=65 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3490047,"at":"2026-12-21T10:07:02.554Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=65 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3490252,"at":"2026-12-21T10:07:02.680Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=65 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3490484,"at":"2026-12-21T10:07:02.811Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=65 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3490711,"at":"2026-12-21T10:07:02.942Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=65 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3490951,"at":"2026-12-21T10:07:03.081Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=66 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3491147,"at":"2026-12-21T10:07:03.207Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=66 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3491290,"at":"2026-12-21T10:07:03.328Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=66 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3491441,"at":"2026-12-21T10:07:03.457Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=66 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3491620,"at":"2026-12-21T10:07:03.578Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=66 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3491768,"at":"2026-12-21T10:07:03.712Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=66 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3491924,"at":"2026-12-21T10:07:03.833Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=66 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3492069,"at":"2026-12-21T10:07:03.965Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=67 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3492218,"at":"2026-12-21T10:07:04.098Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=67 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3492376,"at":"2026-12-21T10:07:04.218Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=67 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3492527,"at":"2026-12-21T10:07:04.360Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=67 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3492702,"at":"2026-12-21T10:07:04.483Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=67 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3492848,"at":"2026-12-21T10:07:04.607Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=67 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3493039,"at":"2026-12-21T10:07:04.740Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=67 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3493214,"at":"2026-12-21T10:07:04.864Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=68 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3493370,"at":"2026-12-21T10:07:04.989Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=68 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3493517,"at":"2026-12-21T10:07:05.112Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=68 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3493673,"at":"2026-12-21T10:07:05.232Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=68 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3493824,"at":"2026-12-21T10:07:05.348Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=68 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3493966,"at":"2026-12-21T10:07:05.476Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=68 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3494160,"at":"2026-12-21T10:07:05.607Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=68 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3494318,"at":"2026-12-21T10:07:05.767Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=69 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3494525,"at":"2026-12-21T10:07:05.925Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=69 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3494725,"at":"2026-12-21T10:07:06.056Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=69 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3494888,"at":"2026-12-21T10:07:06.182Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=69 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3495027,"at":"2026-12-21T10:07:06.313Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=69 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3495187,"at":"2026-12-21T10:07:06.452Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=69 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3495391,"at":"2026-12-21T10:07:06.604Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=69 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3495573,"at":"2026-12-21T10:07:06.726Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=70 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3495721,"at":"2026-12-21T10:07:06.860Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=70 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3495874,"at":"2026-12-21T10:07:06.986Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=70 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3496034,"at":"2026-12-21T10:07:07.127Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=70 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3496201,"at":"2026-12-21T10:07:07.259Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=70 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3496386,"at":"2026-12-21T10:07:07.390Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=70 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3496683,"at":"2026-12-21T10:07:07.519Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=70 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3497012,"at":"2026-12-21T10:07:07.650Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=NO_LEARNING hour=71 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3497335,"at":"2026-12-21T10:07:07.785Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=FUTILITY_ONLY hour=71 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3497661,"at":"2026-12-21T10:07:07.913Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=CALIBRATION_ONLY hour=71 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3497998,"at":"2026-12-21T10:07:08.049Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=BOTH_PERSISTENT hour=71 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3498324,"at":"2026-12-21T10:07:08.197Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=RESTART_NAIVE hour=71 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3498706,"at":"2026-12-21T10:07:08.330Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=MEMORY_ABLATED hour=71 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3499042,"at":"2026-12-21T10:07:08.471Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":0,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}
+=== arm=HEALTHY_STALE_MEMORY hour=71 mode=act rc=0
+MEMCAUSAL_RESULT {"mode":"act","label":"e2","pid":3499360,"at":"2026-12-21T10:07:08.607Z","engine":"capsule","executed":["trim_remote_working_set"],"futilityCounters":{"withheld":0,"probes":1,"recorded":0,"failed":0,"lastError":""},"probeState":"ABSENT"}

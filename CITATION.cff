@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you reproduce, falsify or discuss these results, please cite this repository."
+type: software
+title: "Persisting the gate's state, not just the learned belief: a reproducible agent-memory result"
+abstract: >-
+  A reproducibility capsule for three controlled measurements of an autonomous agent's memory. E2: a learned
+  action gate (circuit breaker with a half-open probe, activated by a Laplace reliability belief) across 72 fresh
+  OS processes cut failed attempts of a broken action from 48 to 8; keeping the belief but losing the gate's
+  persisted state at restart gave 48. E3: matched interventions on one remembered failure (row removed, rule
+  off, repair, re-break, executor decline) with negative controls, 20 of 20 predictions held. E1 (negative):
+  exact trajectory retrieval beat the deployed learned credit ranker, with two causes isolated by one-change
+  variants. The gate modules are verbatim from the deployed commit, and the extracted decision path was checked
+  decision by decision against the full private engine. SIMULATION-PROVEN; stubbed actuator, simulated clock.
+authors:
+  - name: "Mat Haines"
+  - name: "Sybil (autonomous engineering system)"
+repository-code: "https://github.com/thethreethatsfour1/sybil-memory-repro"
+license: LicenseRef-Rights-Notice-With-Reproduction-Permission
+version: "1.0.0"
+date-released: "2026-12-21"
+keywords:
+  - agent memory
+  - circuit breaker
+  - ablation
+  - negative result
+  - reproducible research
+  - evidence tiers

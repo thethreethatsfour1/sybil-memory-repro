@@ -1,0 +1,29 @@
+{
+  "arms": {
+    "base": {
+      "equal": true
+    },
+    "NO_LEARNING": {
+      "equal": true
+    },
+    "FUTILITY_ONLY": {
+      "equal": true
+    },
+    "CALIBRATION_ONLY": {
+      "equal": true
+    },
+    "BOTH_PERSISTENT": {
+      "equal": true
+    },
+    "RESTART_NAIVE": {
+      "equal": true
+    },
+    "MEMORY_ABLATED": {
+      "equal": true
+    },
+    "HEALTHY_STALE_MEMORY": {
+      "equal": true
+    }
+  },
+  "all_equal": true
+}
