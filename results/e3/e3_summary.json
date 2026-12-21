@@ -1,144 +1,144 @@
 {
   "source": "e3/e3_rows.jsonl",
-  "rows_sha256": "995a58d9c846bcb0eacb760a8e10ba9bfc1285134b56b80b9c6b77e414d8db91",
+  "rows_sha256": "e4c0ed56802157660ff6129e527ac21634aa0083a2aa4038c8871e6fb331d0c6",
   "arms": [
     {
       "arm": "R1_learn_6_failures",
       "tests": "six failures through the engine produce the reliability belief 1/8",
-      "target_ran": true,
+      "target_offered_to_executor": true,
       "unrelated_all_ran": null,
       "pass": true
     },
     {
       "arm": "R2_fresh_first_encounter",
       "tests": "a fresh process with the belief and no probe on record runs ONE probe, which fails and is persisted",
-      "target_ran": true,
+      "target_offered_to_executor": true,
       "unrelated_all_ran": true,
       "pass": true
     },
     {
       "arm": "R3_fresh_inside_window",
       "tests": "the next fresh process withholds the action",
-      "target_ran": false,
+      "target_offered_to_executor": false,
       "unrelated_all_ran": true,
       "pass": true
     },
     {
       "arm": "R4_fresh_inside_window_again",
       "tests": "and the next",
-      "target_ran": false,
+      "target_offered_to_executor": false,
       "unrelated_all_ran": true,
       "pass": true
     },
     {
       "arm": "M_PRESENT",
       "tests": "matched copy, nothing changed: withheld",
-      "target_ran": false,
+      "target_offered_to_executor": false,
       "unrelated_all_ran": true,
       "pass": true
     },
     {
       "arm": "M_ONE_ROW_WITHHELD",
       "tests": "matched copy, the ONE belief row removed: the action runs",
-      "target_ran": true,
+      "target_offered_to_executor": true,
       "unrelated_all_ran": true,
       "pass": true
     },
     {
       "arm": "M_PRESENT_RULE_OFF",
       "tests": "matched copy, the rule switched off: the action runs",
-      "target_ran": true,
+      "target_offered_to_executor": true,
       "unrelated_all_ran": true,
       "pass": true
     },
     {
       "arm": "M_PRESENT_PROBE_STATE_REMOVED",
       "tests": "matched copy, the gate's probe record removed: one probe runs",
-      "target_ran": true,
+      "target_offered_to_executor": true,
       "unrelated_all_ran": true,
       "pass": true
     },
     {
       "arm": "M_PRESENT_PROBE_STATE_REMOVED_second",
       "tests": "...and the next process withholds again",
-      "target_ran": false,
+      "target_offered_to_executor": false,
       "unrelated_all_ran": true,
       "pass": true
     },
     {
       "arm": "V1_REPAIRED_probe_succeeds",
       "tests": "the action is repaired: the probe runs and succeeds",
-      "target_ran": true,
+      "target_offered_to_executor": true,
       "unrelated_all_ran": true,
       "pass": true
     },
     {
       "arm": "V2_REPAIRED_next_process_proceeds",
       "tests": "next process: the door is open (a first-hand success outranks the stale belief)",
-      "target_ran": true,
+      "target_offered_to_executor": true,
       "unrelated_all_ran": true,
       "pass": true
     },
     {
       "arm": "V3_BROKEN_AGAIN_runs_and_fails",
       "tests": "broken again: it runs once more and fails",
-      "target_ran": true,
+      "target_offered_to_executor": true,
       "unrelated_all_ran": true,
       "pass": true
     },
     {
       "arm": "V4_BROKEN_AGAIN_next_process_withholds",
       "tests": "next process: suppressed again",
-      "target_ran": false,
+      "target_offered_to_executor": false,
       "unrelated_all_ran": true,
       "pass": true
     },
     {
       "arm": "M_CONTROLS_INJECTED_020_AND_PIPELINE_0049",
       "tests": "look-alike rows (another action at 0.20, a non-action proxy at 0.049) stop nothing else; target still withheld",
-      "target_ran": false,
+      "target_offered_to_executor": false,
       "unrelated_all_ran": true,
       "pass": true
     },
     {
       "arm": "N1_PROBE_DUE_EXECUTOR_DECLINES",
       "tests": "the executor declines (nothing ran): the probe is NOT spent",
-      "target_ran": true,
+      "target_offered_to_executor": true,
       "unrelated_all_ran": true,
       "pass": true
     },
     {
       "arm": "N2_DECLINE_AGAIN_still_probe_due",
       "tests": "still due after a second decline",
-      "target_ran": true,
+      "target_offered_to_executor": true,
       "unrelated_all_ran": true,
       "pass": true
     },
     {
       "arm": "N3_NEXT_PROCESS_RUNS_AND_FAILS_as_probe",
       "tests": "next process runs the probe and it fails",
-      "target_ran": true,
+      "target_offered_to_executor": true,
       "unrelated_all_ran": true,
       "pass": true
     },
     {
       "arm": "N4_NEXT_PROCESS_withholds",
       "tests": "then withheld",
-      "target_ran": false,
+      "target_offered_to_executor": false,
       "unrelated_all_ran": true,
       "pass": true
     },
     {
       "arm": "N5_LEARN_6_DECLINES",
       "tests": "six declines teach no reliability belief about the action",
-      "target_ran": true,
+      "target_offered_to_executor": true,
       "unrelated_all_ran": null,
       "pass": true
     },
     {
       "arm": "N6_AFTER_6_DECLINES_fresh",
       "tests": "so a fresh process runs it",
-      "target_ran": true,
+      "target_offered_to_executor": true,
       "unrelated_all_ran": true,
       "pass": true
     }

@@ -9,6 +9,7 @@ const R = resolve(process.argv[2] ?? 'results');
 const j = (p) => JSON.parse(readFileSync(p, 'utf8'));
 const e2 = j(join(R, 'e2/e2_summary.json'));
 const e3 = j(join(R, 'e3/e3_summary.json'));
+const e2b = existsSync(join(R, 'e2b/e2b_summary.json')) ? j(join(R, 'e2b/e2b_summary.json')) : null;
 const e1 = j(join(R, 'e1/e1_summary.json'));
 const variants = ['LASTAT', 'NOGUARD', 'DECAY', 'DECAY_NOGUARD'].map((v) => [v, join(R, `e1/e1_summary_${v}.json`)]).filter(([, p]) => existsSync(p)).map(([v, p]) => [v, j(p)]);
 const check = existsSync(join(R, 'CHECKS.json')) ? j(join(R, 'CHECKS.json')) : null;
@@ -117,12 +118,25 @@ function md() {
   for (const arm of ARMS) if (e2.arms[arm]) L.push(`${arm.padEnd(21)} ${e2.arms[arm].timeline}`);
   L.push('```', '</details>', '');
   L.push(`Claims as measured: failed attempts NO_LEARNING ${c['E2.1 persistent learned gating cuts failed attempts'].no_learning_failed} → BOTH_PERSISTENT ${c['E2.1 persistent learned gating cuts failed attempts'].both_persistent_failed}; RESTART_NAIVE ${c['E2.2 belief kept, gate control state lost at restart'].restart_naive_failed}; HEALTHY_STALE_MEMORY failed ${c['E2.3 stale failing memory on a healthy action'].healthy_stale_failed}, missed ${c['E2.3 stale failing memory on a healthy action'].healthy_stale_missed} of ${c['E2.3 stale failing memory on a healthy action'].healthy_stale_attempts} runs.`, '');
-  L.push('Recovery latency 0 h after the repair at h36 is a coincidence of this schedule (h36 is a probe hour). The bound the code guarantees is the probe window: up to 6 h.', '');
+  L.push('Recovery 0 h after the repair at h36 is a coincidence of this schedule: h36 falls on a probe hour. E2b below moves the repair hour.', '');
+  if (e2b) {
+    const f = e2b.findings;
+    L.push('## E2b: repair-hour sweep (added after an independent re-run found an error in the first release)', '');
+    L.push(`The first release said recovery after a repair is bounded by one 6 h probe window. That holds for the futility gate alone: slowest recovery **${f.futility_only_max_recovery_h} h** over repair hours ${e2b.repair_hours.join(', ')}. It does **not** hold with both gates on, as deployed: slowest recovery **${f.both_persistent_max_recovery_h} h**, and attempts up to **${f.both_persistent_longest_gap_h} h** apart while broken. Once the calibration gate's scorecard reaches its minimum n = 10, a calibration hold declines the futility gate's probe without spending it. The two waiting periods then add in series: 6 h of futility withholding, then calibration's stretch of opportunities.`, '');
+    L.push('| repair hour | arm | first run after repair (h) | missed working hours | failed attempts before repair | longest gap between attempts while broken (h) | timeline |', '|---|---|---|---|---|---|---|');
+    for (const Rh of e2b.repair_hours) for (const arm of ['FUTILITY_ONLY', 'CALIBRATION_ONLY', 'BOTH_PERSISTENT']) {
+      const c = e2b.cells[Rh][arm];
+      L.push(`| ${Rh} | ${arm} | ${c.recovery_h} | ${c.missed_while_working} | ${c.failed_attempts} | ${c.longest_gap_between_attempts_while_broken_h} | \`${c.timeline}\` |`);
+    }
+    L.push('');
+  }
 
   L.push('## E3: one remembered failure, matched interventions in fresh processes', '');
-  L.push(`Verdict **${e3.verdict}**: ${e3.passed}/${e3.total} predictions held. Negative control: the three unrelated actions ran in ${e3.negative_control.unrelated_actions_ran_in_all ? 'every one' : 'NOT every one'} of the ${e3.negative_control.act_cycles} act cycles.`, '');
-  L.push('| arm | prediction tested | target ran | unrelated actions all ran | held |', '|---|---|---|---|---|');
-  for (const a of e3.arms) L.push(`| ${a.arm} | ${a.tests} | ${a.target_ran ? 'yes' : 'no'} | ${a.unrelated_all_ran === null ? '(learn)' : a.unrelated_all_ran ? 'yes' : 'NO'} | ${a.pass ? 'PASS' : '**FAIL**'} |`);
+  L.push(`Verdict **${e3.verdict}**: ${e3.passed}/${e3.total} predictions held.`, '');
+  L.push("Each arm's prediction is its name in the private protocol. This repository cannot prove the predictions were written before the run, and several are near-certain given the code. They are interventions that show WHICH stored record causes the withholding, not surprising forecasts.", '');
+  L.push(`Negative control: the three unrelated actions ran in ${e3.negative_control.unrelated_actions_ran_in_all ? 'every one' : 'NOT every one'} of the ${e3.negative_control.act_cycles} act cycles.`, '');
+  L.push('| arm | prediction tested | engine asked the executor to run the target (a decline counts as asked) | unrelated actions all ran | held |', '|---|---|---|---|---|');
+  for (const a of e3.arms) L.push(`| ${a.arm} | ${a.tests} | ${a.target_offered_to_executor ? (/DECLINE/.test(a.arm) ? 'yes, and it declined' : 'yes') : 'no'} | ${a.unrelated_all_ran === null ? '(learn)' : a.unrelated_all_ran ? 'yes' : 'NO'} | ${a.pass ? 'PASS' : '**FAIL**'} |`);
   L.push('');
 
   L.push('## E1 (negative result): learned outcome credit vs. exact trajectory retrieval', '');
@@ -149,7 +163,8 @@ function readmeBlock(relResults) {
   const a = (k) => e2.arms[k];
   const t = e1.tests.CREDIT_vs_RETR_EXACT_success;
   const L = [];
-  L.push(`**Result.** Over a 72-hour fault schedule run as 72 fresh OS processes, the learned gate with its state persisted cut failed attempts of a broken action from **${a('NO_LEARNING').failed_attempts} to ${a('BOTH_PERSISTENT').failed_attempts}** and missed **${a('BOTH_PERSISTENT').missed_while_working}** working hours. Keeping the learned belief but losing the gate's own state at each restart gave **${a('RESTART_NAIVE').failed_attempts}** failures, the same as having no gate. Deleting the one memory row, or switching the rule off, makes the action run again. A repair reopens it at the next probe, and a re-break suppresses it after one failure (E3: **${e3.passed}/${e3.total}** pre-stated predictions held). The negative result is kept: exact trajectory retrieval beat the deployed learned credit ranker by **${(-t.meanDiff * 100).toFixed(1)} points** (E1, p = ${t.p_two_sided.toPrecision(2)}).`, '');
+  L.push(`**Result.** Over a 72-hour fault schedule run as 72 fresh OS processes, the learned gate with its state persisted cut failed attempts of a broken action from **${a('NO_LEARNING').failed_attempts} to ${a('BOTH_PERSISTENT').failed_attempts}** and missed **${a('BOTH_PERSISTENT').missed_while_working}** working hours. Keeping the learned belief but losing the gate's own state at each restart gave **${a('RESTART_NAIVE').failed_attempts}** failures, the same as having no gate. Deleting the one memory row, or switching the rule off, makes the action run again. A repair reopens it at the next probe, and a re-break suppresses it after one failure (E3: **${e3.passed}/${e3.total}** predictions held). The negative result is kept: exact trajectory retrieval beat the deployed learned credit ranker by **${(-t.meanDiff * 100).toFixed(1)} points** (E1, p = ${t.p_two_sided.toPrecision(2)}).`, '');
+  if (e2b) L.push(`**Correction to the first release, found by an independent re-run.** With both gates on, as deployed, recovery after a repair is *not* bounded by the 6 h probe window. Moving the repair later (E2b) gave recoveries of up to **${e2b.findings.both_persistent_max_recovery_h} h** and attempts **${e2b.findings.both_persistent_longest_gap_h} h** apart, against at most ${e2b.findings.futility_only_max_recovery_h} h for the futility gate alone. The full private engine does the same. See [VERIFICATION.md](VERIFICATION.md).`, '');
   L.push('| arm (72 fresh processes each) | failed attempts | missed working hours |', '|---|---|---|');
   for (const [k, label] of [['NO_LEARNING', 'no gate'], ['BOTH_PERSISTENT', 'learned gate, state persisted (as deployed)'], ['RESTART_NAIVE', 'belief persisted, gate state lost at restart'], ['HEALTHY_STALE_MEMORY', 'memory says "failing", action actually healthy']]) L.push(`| \`${k}\`: ${label} | ${a(k).failed_attempts} | ${a(k).missed_while_working} |`);
   L.push('', `![E2: what each of the 504 fresh processes did](${relResults}/e2_timeline.svg)`, '');

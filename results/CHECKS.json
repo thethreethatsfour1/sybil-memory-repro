@@ -3,31 +3,44 @@
   "node": "v24.13.0",
   "platform": "linux-x64",
   "cpus": 32,
-  "finished_utc": "2026-12-21T10:05:33.889Z",
-  "seconds": 116,
+  "finished_utc": "2026-12-21T10:41:41.287Z",
+  "seconds": 241,
   "e2_trace_sha256": "1a0529e041a79cb7e288f43336e05b798ecbbcc2a994912c1131d909639ec141",
+  "e2b_trace_sha256": "efa53b246d95e3b6e250b781cd7fbc5fe153f6a07d8d6962e6de093060e88b88",
   "e3_trace_sha256": "77bae08edb9529bcb0d2d7d15141392f915475fb45f4fe99af1a3f624d040aef",
   "checks": [
     {
-      "name": "E2 decision trace == expected (== full private engine)",
+      "name": "E2 decision trace == the published private-engine trace (expected/)",
       "expected": "1a0529e041a79cb7",
       "observed": "1a0529e041a79cb7",
       "pass": true
     },
     {
-      "name": "E2 rows differing from the private engine run",
+      "name": "E2 rows differing from the published private-engine rows",
       "expected": "0",
       "observed": "0",
       "pass": true
     },
     {
-      "name": "E3 decision trace == expected (== full private engine)",
+      "name": "E2 final on-disk gate state == the published private-engine state (8 dirs)",
+      "expected": "8/8",
+      "observed": "8/8",
+      "pass": true
+    },
+    {
+      "name": "E2b decision trace == the published private-engine trace (expected/)",
+      "expected": "efa53b246d95e3b6",
+      "observed": "efa53b246d95e3b6",
+      "pass": true
+    },
+    {
+      "name": "E3 decision trace == the published private-engine trace (expected/)",
       "expected": "77bae08edb9529bc",
       "observed": "77bae08edb9529bc",
       "pass": true
     },
     {
-      "name": "E3 rows differing from the private engine run",
+      "name": "E3 rows differing from the published private-engine rows",
       "expected": "0",
       "observed": "0",
       "pass": true
@@ -60,6 +73,18 @@
       "name": "E2 processes: distinct pids, non-zero exits",
       "expected": "504, 0",
       "observed": "504, 0",
+      "pass": true
+    },
+    {
+      "name": "E2b futility gate alone: slowest recovery after a repair (bound: under one 6 h window)",
+      "expected": "<= 5 h",
+      "observed": "3 h",
+      "pass": true
+    },
+    {
+      "name": "E2b both gates (as deployed): slowest recovery after a repair (the 6 h bound does NOT hold)",
+      "expected": "10 h",
+      "observed": "10 h",
       "pass": true
     },
     {

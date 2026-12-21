@@ -1,7 +1,7 @@
 {
   "experiment": "E1_credit_vs_retrieval",
   "module": "<outside-repo>/memoryCredit.DECAY_NOGUARD.ts",
-  "utc": "2026-12-21T10:05:33.825Z",
+  "utc": "2026-12-21T10:41:41.251Z",
   "seeds": 20,
   "T": 400,
   "eps": 0.1,
@@ -18,7 +18,7 @@
     "scanner frame drops at the house",
     "scanner frame drops at the office"
   ],
-  "scratch": "e1-credit-vs-retrieval-SqkLmy",
+  "scratch": "e1-credit-vs-retrieval-IRbNp6",
   "summary": {
     "ORACLE": {
       "n_seeds": 20,
@@ -185,6 +185,6 @@
     "agree": 160,
     "total": 160,
     "distinctChildPids": 20,
-    "parentPid": 3273090
+    "parentPid": 3388346
   }
 }

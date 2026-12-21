@@ -1,0 +1,155 @@
+{
+  "source": "e2b/e2b_rows.jsonl",
+  "rows_sha256": "d1acf517f79dccc718ac4f81da94abab6f9be2fbd63b75a34e0564a74bb46311",
+  "repair_hours": [
+    36,
+    39,
+    42,
+    48,
+    54
+  ],
+  "cells": {
+    "36": {
+      "FUTILITY_ONLY": {
+        "recovery_h": 0,
+        "missed_while_working": 0,
+        "failed_attempts": 6,
+        "longest_gap_between_attempts_while_broken_h": 6,
+        "nonzero_rc": 0,
+        "timeline": "X.....X.....X.....X.....X.....X.....XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+      },
+      "CALIBRATION_ONLY": {
+        "recovery_h": 4,
+        "missed_while_working": 4,
+        "failed_attempts": 12,
+        "longest_gap_between_attempts_while_broken_h": 7,
+        "nonzero_rc": 0,
+        "timeline": "XXXXXXXX.....X.....X......X......X......XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+      },
+      "BOTH_PERSISTENT": {
+        "recovery_h": 0,
+        "missed_while_working": 0,
+        "failed_attempts": 6,
+        "longest_gap_between_attempts_while_broken_h": 6,
+        "nonzero_rc": 0,
+        "timeline": "X.....X.....X.....X.....X.....X.....XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+      }
+    },
+    "39": {
+      "FUTILITY_ONLY": {
+        "recovery_h": 3,
+        "missed_while_working": 3,
+        "failed_attempts": 7,
+        "longest_gap_between_attempts_while_broken_h": 6,
+        "nonzero_rc": 0,
+        "timeline": "X.....X.....X.....X.....X.....X.....X.....XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+      },
+      "CALIBRATION_ONLY": {
+        "recovery_h": 1,
+        "missed_while_working": 1,
+        "failed_attempts": 12,
+        "longest_gap_between_attempts_while_broken_h": 7,
+        "nonzero_rc": 0,
+        "timeline": "XXXXXXXX.....X.....X......X......X......XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+      },
+      "BOTH_PERSISTENT": {
+        "recovery_h": 3,
+        "missed_while_working": 3,
+        "failed_attempts": 7,
+        "longest_gap_between_attempts_while_broken_h": 6,
+        "nonzero_rc": 0,
+        "timeline": "X.....X.....X.....X.....X.....X.....X.....XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+      }
+    },
+    "42": {
+      "FUTILITY_ONLY": {
+        "recovery_h": 0,
+        "missed_while_working": 0,
+        "failed_attempts": 7,
+        "longest_gap_between_attempts_while_broken_h": 6,
+        "nonzero_rc": 0,
+        "timeline": "X.....X.....X.....X.....X.....X.....X.....XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+      },
+      "CALIBRATION_ONLY": {
+        "recovery_h": 5,
+        "missed_while_working": 5,
+        "failed_attempts": 13,
+        "longest_gap_between_attempts_while_broken_h": 7,
+        "nonzero_rc": 0,
+        "timeline": "XXXXXXXX.....X.....X......X......X......X......XXXXXXXXXXXXXXXXXXXXXXXXX"
+      },
+      "BOTH_PERSISTENT": {
+        "recovery_h": 0,
+        "missed_while_working": 0,
+        "failed_attempts": 7,
+        "longest_gap_between_attempts_while_broken_h": 6,
+        "nonzero_rc": 0,
+        "timeline": "X.....X.....X.....X.....X.....X.....X.....XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+      }
+    },
+    "48": {
+      "FUTILITY_ONLY": {
+        "recovery_h": 0,
+        "missed_while_working": 0,
+        "failed_attempts": 8,
+        "longest_gap_between_attempts_while_broken_h": 6,
+        "nonzero_rc": 0,
+        "timeline": "X.....X.....X.....X.....X.....X.....X.....X.....XXXXXXXXXXXXXXXXXXXXXXXX"
+      },
+      "CALIBRATION_ONLY": {
+        "recovery_h": 6,
+        "missed_while_working": 6,
+        "failed_attempts": 14,
+        "longest_gap_between_attempts_while_broken_h": 7,
+        "nonzero_rc": 0,
+        "timeline": "XXXXXXXX.....X.....X......X......X......X......X......XXXXXXXXXXXXXXXXXX"
+      },
+      "BOTH_PERSISTENT": {
+        "recovery_h": 5,
+        "missed_while_working": 5,
+        "failed_attempts": 8,
+        "longest_gap_between_attempts_while_broken_h": 6,
+        "nonzero_rc": 0,
+        "timeline": "X.....X.....X.....X.....X.....X.....X.....X..........XXXXXXXXXXXXXXXXXXX"
+      }
+    },
+    "54": {
+      "FUTILITY_ONLY": {
+        "recovery_h": 0,
+        "missed_while_working": 0,
+        "failed_attempts": 9,
+        "longest_gap_between_attempts_while_broken_h": 6,
+        "nonzero_rc": 0,
+        "timeline": "X.....X.....X.....X.....X.....X.....X.....X.....X.....XXXXXXXXXXXXXXXXXX"
+      },
+      "CALIBRATION_ONLY": {
+        "recovery_h": 0,
+        "missed_while_working": 0,
+        "failed_attempts": 14,
+        "longest_gap_between_attempts_while_broken_h": 7,
+        "nonzero_rc": 0,
+        "timeline": "XXXXXXXX.....X.....X......X......X......X......X......XXXXXXXXXXXXXXXXXX"
+      },
+      "BOTH_PERSISTENT": {
+        "recovery_h": 10,
+        "missed_while_working": 10,
+        "failed_attempts": 9,
+        "longest_gap_between_attempts_while_broken_h": 11,
+        "nonzero_rc": 0,
+        "timeline": "X.....X.....X.....X.....X.....X.....X.....X..........X..........XXXXXXXX"
+      }
+    }
+  },
+  "findings": {
+    "futility_only_max_recovery_h": 3,
+    "both_persistent_max_recovery_h": 10,
+    "both_persistent_recovery_by_R": {
+      "36": 0,
+      "39": 3,
+      "42": 0,
+      "48": 5,
+      "54": 10
+    },
+    "both_persistent_longest_gap_h": 11
+  }
+}

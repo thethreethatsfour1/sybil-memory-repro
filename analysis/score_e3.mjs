@@ -8,6 +8,8 @@ const T = 'trim_remote_working_set';
 const KEY = `capability:reliability:action:${T}`;
 const UNRELATED = ['clear_cache', 'advance_improvement_candidate', 'report_status'];
 
+// "executed" lists every call the engine made to the executor. In the N arms the executor then DECLINES
+// (nothing runs), so this is "the engine asked the executor to run it", not "it ran".
 const ran = (r) => (r.result?.executed ?? []).includes(T);
 const probe = (r) => (r.result?.probeState && typeof r.result.probeState === 'object' ? r.result.probeState[KEY] ?? null : null);
 const belief = (r) => (Array.isArray(r.result?.beliefsFile) ? (r.result.beliefsFile.find(([p]) => p === KEY)?.[1] ?? null) : null);
@@ -43,7 +45,7 @@ export function scoreE3(path) {
   const arms = rows.map((r) => {
     const p = PREDICTIONS[r.arm];
     const pass = !!p && r.rc === 0 && !r.result?.error && p[1](r);
-    return { arm: r.arm, tests: p?.[0] ?? '(no prediction)', target_ran: ran(r), unrelated_all_ran: r.result?.mode === 'act' ? unrelatedAllRan(r) : null, pass };
+    return { arm: r.arm, tests: p?.[0] ?? '(no prediction)', target_offered_to_executor: ran(r), unrelated_all_ran: r.result?.mode === 'act' ? unrelatedAllRan(r) : null, pass };
   });
   const actRows = rows.filter((r) => r.result?.mode === 'act');
   return {

@@ -1,0 +1,16 @@
+{
+  "experiment": "E2b_repair_hour_sweep",
+  "repair_hours": [
+    36,
+    39,
+    42,
+    48,
+    54
+  ],
+  "hours": 72,
+  "engine": "capsule",
+  "harness": "harness/harness.ts",
+  "scratch_dir": "memcausal_e2b_kylgkA",
+  "node": "v24.13.0",
+  "finished_utc": "2026-12-21T10:41:01.823Z"
+}

@@ -15,6 +15,8 @@ const out = {
   e2_trace_sha256: traceDigest(trace(join(P, 'e2_rows.bash_runner.jsonl'))),
   e2_source: 'equivalence/private_engine/e2_rows.bash_runner.jsonl (full private engine, original bash runner)',
   e3_trace_sha256: traceDigest(trace(join(P, 'e3_rows.node_runner.jsonl'))),
+  e2b_trace_sha256: traceDigest(trace(join(P, 'e2b_rows.node_runner.jsonl'))),
+  e2b_source: 'equivalence/private_engine/e2b_rows.node_runner.jsonl (full private engine, this repo\'s runner)',
   e3_source: 'equivalence/private_engine/e3_rows.node_runner.jsonl (full private engine, this repo\'s runner)',
   e1_rows_sha256: {
     DEPLOYED: e1Digest(join(P, 'e1_rows.deployed_dist.jsonl')),

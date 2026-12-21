@@ -2,7 +2,7 @@
   "experiment": "E3_causal_arms",
   "engine": "capsule",
   "harness": "harness/harness.ts",
-  "scratch_dir": "memcausal_e3_TfF0fZ",
+  "scratch_dir": "memcausal_e3_GawGFc",
   "node": "v24.13.0",
-  "finished_utc": "2026-12-21T10:04:43.155Z"
+  "finished_utc": "2026-12-21T10:41:04.466Z"
 }

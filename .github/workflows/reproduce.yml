@@ -1,8 +1,13 @@
 name: reproduce
 # Re-runs every experiment from a clean checkout on GitHub's runners and checks each decision against the
 # published traces. The uploaded artifact holds the raw rows, the generated tables and CHECKS.json.
+#
+# MANUAL TRIGGER FOR NOW (Actions -> reproduce -> Run workflow). On 2026-12-21 the push-triggered run of
+# commit f351216 was refused before any step ran, with GitHub's own annotation: "The job was not started
+# because your account is locked due to a billing issue." That is an account-level lock on the publisher's
+# GitHub account, not a property of this workflow. Until it is cleared, the independent re-runs are the
+# ones recorded in VERIFICATION.md. Switch back to `push:` once hosted runners start again.
 on:
-  push:
   workflow_dispatch:
 permissions:
   contents: read

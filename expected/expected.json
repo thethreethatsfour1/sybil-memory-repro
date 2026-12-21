@@ -3,6 +3,8 @@
   "e2_trace_sha256": "1a0529e041a79cb7e288f43336e05b798ecbbcc2a994912c1131d909639ec141",
   "e2_source": "equivalence/private_engine/e2_rows.bash_runner.jsonl (full private engine, original bash runner)",
   "e3_trace_sha256": "77bae08edb9529bcb0d2d7d15141392f915475fb45f4fe99af1a3f624d040aef",
+  "e2b_trace_sha256": "efa53b246d95e3b6e250b781cd7fbc5fe153f6a07d8d6962e6de093060e88b88",
+  "e2b_source": "equivalence/private_engine/e2b_rows.node_runner.jsonl (full private engine, this repo's runner)",
   "e3_source": "equivalence/private_engine/e3_rows.node_runner.jsonl (full private engine, this repo's runner)",
   "e1_rows_sha256": {
     "DEPLOYED": "97cb2d85c28482ec6ea4b3d87a9088ab61458830e61e1a6e238e9fd14f2b5e03",

@@ -12,7 +12,8 @@ compared the results with the capsule.
 |---|---|---|
 | E2, private engine with the **original bash runner** vs. the private engine with **this repo's Node runner** | 505 normalised decision rows | identical: the runner port is faithful |
 | E2, private engine (Node runner) vs. **capsule** (Node runner) | 505 normalised decision rows | **identical** |
-| E2 final on-disk gate state, private engine vs. capsule, for base plus all 7 arms: verb scorecards (`value_outcomes.json`: discounted n, resolved, totals, tiers, every `[p_before, outcome]` pair), probe records, reliability beliefs | 8 directories | **identical** (`private_engine/e2_final_state_check.json`) |
+| E2 final on-disk gate state, private engine vs. capsule, for base plus all 7 arms: verb scorecards (`value_outcomes.json`: discounted n, resolved, totals, tiers, every `[p_before, outcome]` pair), probe records, reliability beliefs | 8 directories | **identical**. The private engine's state itself is published (`private_engine/e2_final_state.json`), and every `npm run reproduce` compares your run's final state with it |
+| E2b (repair-hour sweep, added after the first release), private engine vs. capsule | 1,081 normalised decision rows | **identical**, including the slow recovery with both gates on. This sweep exercises a path E2 never did: the calibration hold declining a futility probe |
 | E3, private engine vs. capsule (same Node runner) | 20 arms | **identical** |
 | E1, the **deployed compiled module** run inside the production container vs. the **verbatim TypeScript source** run here | 160 rows, summary and all 6 tests | **identical**, after removing the scratch path and child pid |
 | E1 on today's module vs. the December 7 receipts (an older commit) | every number in the published table, including all 4 variants | unchanged |

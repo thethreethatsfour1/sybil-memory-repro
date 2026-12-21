@@ -38,4 +38,4 @@ the December 7 numbers exactly (see `equivalence/README.md`).
 - tsx 4.21.0, the same version the private repository uses, pinned in `package-lock.json`.
 - Private-engine runs: Node v24.13.0 on the host; E1 on the deployed compiled module ran on Node v24.19.0 inside
   the production container.
-- Capsule reference run (`results/`): Node v24.13.0, linux-x64. The repository's CI runs Node 22 and 24.
+- Capsule reference run (`results/`): Node v24.13.0, linux-x64. The repository's CI workflow is configured for Node 22 and 24, but GitHub has not let it run: the publisher's account is under a billing lock. See VERIFICATION.md for the re-runs that did happen.

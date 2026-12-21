@@ -24,5 +24,16 @@ explicitly **non-comparable** internal run on a local model with at least 32k co
 750 task-runs would take over 250 hours, so it needs a GPU or a faster model first. A comparable submission
 needs the paid GPT-5.4 evaluation deployment and the owner's approval to spend.
 
+## Re-checking the STATE-Bench gate numbers yourself
+
+The two scripts in `benchmarks/statebench/` produced the "fires 0 times", "lowest reliability 0.667" and
+"31 of 2,842" figures above. Run them against STATE-Bench at commit `9f947e1` (2026-12-02):
+
+```bash
+git clone https://github.com/microsoft/STATE-Bench && git -C STATE-Bench checkout 9f947e10e4be541535548e0b95651225afbafa1d
+python3 benchmarks/statebench/gate_would_fire_census.py STATE-Bench/datasets/train_task_trajectories
+python3 benchmarks/statebench/train_tool_error_census.py STATE-Bench/datasets/train_task_trajectories
+```
+
 The full scoping notes, with file and line references into both repositories, are kept with the publisher's
 receipts. This file is the public summary.

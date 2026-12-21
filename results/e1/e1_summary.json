@@ -1,7 +1,7 @@
 {
   "experiment": "E1_credit_vs_retrieval",
   "module": "src/upstream/server/autonomy/memoryCredit.ts",
-  "utc": "2026-12-21T10:04:50.799Z",
+  "utc": "2026-12-21T10:41:11.844Z",
   "seeds": 20,
   "T": 400,
   "eps": 0.1,
@@ -18,7 +18,7 @@
     "scanner frame drops at the house",
     "scanner frame drops at the office"
   ],
-  "scratch": "e1-credit-vs-retrieval-k3QUL8",
+  "scratch": "e1-credit-vs-retrieval-DpaQQ7",
   "summary": {
     "ORACLE": {
       "n_seeds": 20,
@@ -193,6 +193,6 @@
     "agree": 160,
     "total": 160,
     "distinctChildPids": 20,
-    "parentPid": 3194576
+    "parentPid": 3329386
   }
 }

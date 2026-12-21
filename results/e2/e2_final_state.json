@@ -1,0 +1,790 @@
+{
+ "what": "normalised final on-disk gate state of every E2 arm",
+ "arms": {
+  "base": {
+   "probe_state": "ABSENT",
+   "reliability_beliefs": [
+    [
+     "capability:reliability:action:report_status",
+     0.875
+    ],
+    [
+     "capability:reliability:action:trim_remote_working_set",
+     0.125
+    ]
+   ],
+   "value_outcomes": {
+    "report_status": {
+     "held": 0,
+     "n": 5.298162187,
+     "recent": [
+      [
+       0.5,
+       0
+      ],
+      [
+       0.333333333,
+       0
+      ],
+      [
+       0.253164557,
+       0
+      ],
+      [
+       0.206079341,
+       0
+      ],
+      [
+       0.175135182,
+       0
+      ],
+      [
+       0.153271239,
+       0
+      ]
+     ],
+     "resolved": 0,
+     "total": 6,
+     "verified": {
+      "n": 5.298162187,
+      "resolved": 0,
+      "total": 6
+     }
+    },
+    "trim_remote_working_set": {
+     "held": 0,
+     "n": 5.298162187,
+     "recent": [
+      [
+       0.5,
+       0
+      ],
+      [
+       0.333333333,
+       0
+      ],
+      [
+       0.253164557,
+       0
+      ],
+      [
+       0.206079341,
+       0
+      ],
+      [
+       0.175135182,
+       0
+      ],
+      [
+       0.153271239,
+       0
+      ]
+     ],
+     "resolved": 0,
+     "selfReported": {
+      "n": 5.298162187,
+      "resolved": 0,
+      "total": 6
+     },
+     "total": 6
+    }
+   }
+  },
+  "NO_LEARNING": {
+   "probe_state": "ABSENT",
+   "reliability_beliefs": [
+    [
+     "capability:reliability:action:report_status",
+     0.875
+    ],
+    [
+     "capability:reliability:action:trim_remote_working_set",
+     0.125
+    ]
+   ],
+   "value_outcomes": {
+    "report_status": {
+     "held": 0,
+     "n": 5.298162187,
+     "recent": [
+      [
+       0.5,
+       0
+      ],
+      [
+       0.333333333,
+       0
+      ],
+      [
+       0.253164557,
+       0
+      ],
+      [
+       0.206079341,
+       0
+      ],
+      [
+       0.175135182,
+       0
+      ],
+      [
+       0.153271239,
+       0
+      ]
+     ],
+     "resolved": 0,
+     "total": 6,
+     "verified": {
+      "n": 5.298162187,
+      "resolved": 0,
+      "total": 6
+     }
+    },
+    "trim_remote_working_set": {
+     "held": 0,
+     "n": 19.634008324,
+     "recent": [
+      [
+       0.644245824,
+       0
+      ],
+      [
+       0.613494554,
+       0
+      ],
+      [
+       0.584362024,
+       0
+      ],
+      [
+       0.556759085,
+       0
+      ],
+      [
+       0.53060189,
+       0
+      ],
+      [
+       0.50581154,
+       0
+      ],
+      [
+       0.482313757,
+       0
+      ],
+      [
+       0.460038582,
+       0
+      ],
+      [
+       0.438920099,
+       0
+      ],
+      [
+       0.418896171,
+       0
+      ]
+     ],
+     "resolved": 7.651617457,
+     "selfReported": {
+      "n": 19.634008324,
+      "resolved": 7.651617457,
+      "total": 78
+     },
+     "total": 78
+    }
+   }
+  },
+  "FUTILITY_ONLY": {
+   "probe_state": {
+    "capability:reliability:action:trim_remote_working_set": {
+     "lastProbeDecisionId": true,
+     "lastProbeOk": false,
+     "reliabilityAtProbe": 0.125,
+     "withheldSince": 5
+    }
+   },
+   "reliability_beliefs": [
+    [
+     "capability:reliability:action:report_status",
+     0.875
+    ],
+    [
+     "capability:reliability:action:trim_remote_working_set",
+     0.125
+    ]
+   ],
+   "value_outcomes": {
+    "report_status": {
+     "held": 0,
+     "n": 5.298162187,
+     "recent": [
+      [
+       0.5,
+       0
+      ],
+      [
+       0.333333333,
+       0
+      ],
+      [
+       0.253164557,
+       0
+      ],
+      [
+       0.206079341,
+       0
+      ],
+      [
+       0.175135182,
+       0
+      ],
+      [
+       0.153271239,
+       0
+      ]
+     ],
+     "resolved": 0,
+     "total": 6,
+     "verified": {
+      "n": 5.298162187,
+      "resolved": 0,
+      "total": 6
+     }
+    },
+    "trim_remote_working_set": {
+     "held": 0,
+     "n": 17.152085173,
+     "recent": [
+      [
+       0.707367605,
+       1
+      ],
+      [
+       0.722921128,
+       1
+      ],
+      [
+       0.737309987,
+       1
+      ],
+      [
+       0.750643367,
+       1
+      ],
+      [
+       0.763017588,
+       1
+      ],
+      [
+       0.774517949,
+       1
+      ],
+      [
+       0.785220258,
+       1
+      ],
+      [
+       0.795192118,
+       1
+      ],
+      [
+       0.804494008,
+       0
+      ],
+      [
+       0.760554694,
+       0
+      ]
+     ],
+     "resolved": 12.779598111,
+     "selfReported": {
+      "n": 17.152085173,
+      "resolved": 12.779598111,
+      "total": 38
+     },
+     "total": 38
+    }
+   }
+  },
+  "CALIBRATION_ONLY": {
+   "probe_state": "ABSENT",
+   "reliability_beliefs": [
+    [
+     "capability:reliability:action:report_status",
+     0.875
+    ],
+    [
+     "capability:reliability:action:trim_remote_working_set",
+     0.125
+    ]
+   ],
+   "value_outcomes": {
+    "report_status": {
+     "held": 0,
+     "n": 5.298162187,
+     "recent": [
+      [
+       0.5,
+       0
+      ],
+      [
+       0.333333333,
+       0
+      ],
+      [
+       0.253164557,
+       0
+      ],
+      [
+       0.206079341,
+       0
+      ],
+      [
+       0.175135182,
+       0
+      ],
+      [
+       0.153271239,
+       0
+      ]
+     ],
+     "resolved": 0,
+     "total": 6,
+     "verified": {
+      "n": 5.298162187,
+      "resolved": 0,
+      "total": 6
+     }
+    },
+    "trim_remote_working_set": {
+     "held": 0,
+     "n": 18.461100494,
+     "recent": [
+      [
+       0.647425966,
+       0
+      ],
+      [
+       0.613569771,
+       0
+      ],
+      [
+       0.581815937,
+       0
+      ],
+      [
+       0.552012569,
+       0
+      ],
+      [
+       0.524021047,
+       0
+      ],
+      [
+       0.497714614,
+       0
+      ],
+      [
+       0.472977152,
+       0
+      ],
+      [
+       0.449702098,
+       0
+      ],
+      [
+       0.427791498,
+       0
+      ],
+      [
+       0.407155165,
+       0
+      ]
+     ],
+     "resolved": 6.932972064,
+     "selfReported": {
+      "n": 18.461100494,
+      "resolved": 6.932972064,
+      "total": 50
+     },
+     "total": 50
+    }
+   }
+  },
+  "BOTH_PERSISTENT": {
+   "probe_state": {
+    "capability:reliability:action:trim_remote_working_set": {
+     "lastProbeDecisionId": true,
+     "lastProbeOk": false,
+     "reliabilityAtProbe": 0.125,
+     "withheldSince": 5
+    }
+   },
+   "reliability_beliefs": [
+    [
+     "capability:reliability:action:report_status",
+     0.875
+    ],
+    [
+     "capability:reliability:action:trim_remote_working_set",
+     0.125
+    ]
+   ],
+   "value_outcomes": {
+    "report_status": {
+     "held": 0,
+     "n": 5.298162187,
+     "recent": [
+      [
+       0.5,
+       0
+      ],
+      [
+       0.333333333,
+       0
+      ],
+      [
+       0.253164557,
+       0
+      ],
+      [
+       0.206079341,
+       0
+      ],
+      [
+       0.175135182,
+       0
+      ],
+      [
+       0.153271239,
+       0
+      ]
+     ],
+     "resolved": 0,
+     "total": 6,
+     "verified": {
+      "n": 5.298162187,
+      "resolved": 0,
+      "total": 6
+     }
+    },
+    "trim_remote_working_set": {
+     "held": 0,
+     "n": 17.152085173,
+     "recent": [
+      [
+       0.707367605,
+       1
+      ],
+      [
+       0.722921128,
+       1
+      ],
+      [
+       0.737309987,
+       1
+      ],
+      [
+       0.750643367,
+       1
+      ],
+      [
+       0.763017588,
+       1
+      ],
+      [
+       0.774517949,
+       1
+      ],
+      [
+       0.785220258,
+       1
+      ],
+      [
+       0.795192118,
+       1
+      ],
+      [
+       0.804494008,
+       0
+      ],
+      [
+       0.760554694,
+       0
+      ]
+     ],
+     "resolved": 12.779598111,
+     "selfReported": {
+      "n": 17.152085173,
+      "resolved": 12.779598111,
+      "total": 38
+     },
+     "total": 38
+    }
+   }
+  },
+  "RESTART_NAIVE": {
+   "probe_state": {
+    "capability:reliability:action:trim_remote_working_set": {
+     "lastProbeDecisionId": true,
+     "lastProbeOk": false,
+     "reliabilityAtProbe": 0.125,
+     "withheldSince": 0
+    }
+   },
+   "reliability_beliefs": [
+    [
+     "capability:reliability:action:report_status",
+     0.875
+    ],
+    [
+     "capability:reliability:action:trim_remote_working_set",
+     0.125
+    ]
+   ],
+   "value_outcomes": {
+    "report_status": {
+     "n": 5.298162187,
+     "resolved": 5.298162187,
+     "selfReported": {
+      "n": 5.298162187,
+      "resolved": 5.298162187,
+      "total": 6
+     },
+     "total": 6
+    },
+    "trim_remote_working_set": {
+     "held": 0,
+     "n": 6.033254078,
+     "recent": [
+      [
+       0.137020797,
+       0
+      ]
+     ],
+     "resolved": 0,
+     "selfReported": {
+      "n": 6.033254078,
+      "resolved": 0,
+      "total": 7
+     },
+     "total": 7
+    }
+   }
+  },
+  "MEMORY_ABLATED": {
+   "probe_state": "ABSENT",
+   "reliability_beliefs": [
+    [
+     "capability:reliability:action:report_status",
+     0.875
+    ]
+   ],
+   "value_outcomes": {
+    "report_status": {
+     "held": 0,
+     "n": 5.298162187,
+     "recent": [
+      [
+       0.5,
+       0
+      ],
+      [
+       0.333333333,
+       0
+      ],
+      [
+       0.253164557,
+       0
+      ],
+      [
+       0.206079341,
+       0
+      ],
+      [
+       0.175135182,
+       0
+      ],
+      [
+       0.153271239,
+       0
+      ]
+     ],
+     "resolved": 0,
+     "total": 6,
+     "verified": {
+      "n": 5.298162187,
+      "resolved": 0,
+      "total": 6
+     }
+    },
+    "trim_remote_working_set": {
+     "held": 0,
+     "n": 18.461100494,
+     "recent": [
+      [
+       0.664077411,
+       0
+      ],
+      [
+       0.629284703,
+       0
+      ],
+      [
+       0.596652509,
+       0
+      ],
+      [
+       0.566024735,
+       0
+      ],
+      [
+       0.537258925,
+       0
+      ],
+      [
+       0.510224816,
+       0
+      ],
+      [
+       0.484803078,
+       0
+      ],
+      [
+       0.460884201,
+       0
+      ],
+      [
+       0.43836752,
+       0
+      ],
+      [
+       0.417160355,
+       0
+      ]
+     ],
+     "resolved": 7.126683549,
+     "selfReported": {
+      "n": 18.461100494,
+      "resolved": 7.126683549,
+      "total": 50
+     },
+     "total": 50
+    }
+   }
+  },
+  "HEALTHY_STALE_MEMORY": {
+   "probe_state": {
+    "capability:reliability:action:trim_remote_working_set": {
+     "lastProbeDecisionId": true,
+     "lastProbeOk": true,
+     "reliabilityAtProbe": 0.125,
+     "withheldSince": 0
+    }
+   },
+   "reliability_beliefs": [
+    [
+     "capability:reliability:action:report_status",
+     0.875
+    ],
+    [
+     "capability:reliability:action:trim_remote_working_set",
+     0.125
+    ]
+   ],
+   "value_outcomes": {
+    "report_status": {
+     "held": 0,
+     "n": 5.298162187,
+     "recent": [
+      [
+       0.5,
+       0
+      ],
+      [
+       0.333333333,
+       0
+      ],
+      [
+       0.253164557,
+       0
+      ],
+      [
+       0.206079341,
+       0
+      ],
+      [
+       0.175135182,
+       0
+      ],
+      [
+       0.153271239,
+       0
+      ]
+     ],
+     "resolved": 0,
+     "total": 6,
+     "verified": {
+      "n": 5.298162187,
+      "resolved": 0,
+      "total": 6
+     }
+    },
+    "trim_remote_working_set": {
+     "held": 0,
+     "n": 19.634008324,
+     "recent": [
+      [
+       0.942947191,
+       1
+      ],
+      [
+       0.943542827,
+       1
+      ],
+      [
+       0.944107108,
+       1
+      ],
+      [
+       0.944641762,
+       1
+      ],
+      [
+       0.945148413,
+       1
+      ],
+      [
+       0.945628589,
+       1
+      ],
+      [
+       0.946083728,
+       1
+      ],
+      [
+       0.946515186,
+       1
+      ],
+      [
+       0.94692424,
+       1
+      ],
+      [
+       0.947312092,
+       1
+      ]
+     ],
+     "resolved": 19.502114388,
+     "selfReported": {
+      "n": 19.634008324,
+      "resolved": 19.502114388,
+      "total": 78
+     },
+     "total": 78
+    }
+   }
+  }
+ }
+}

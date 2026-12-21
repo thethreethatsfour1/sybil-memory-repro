@@ -7,15 +7,19 @@ Nothing here is typed by hand. Rows files and their SHA-256 are listed in `SHA25
 
 | check | expected | observed | result |
 |---|---|---|---|
-| E2 decision trace == expected (== full private engine) | 1a0529e041a79cb7 | 1a0529e041a79cb7 | **PASS** |
-| E2 rows differing from the private engine run | 0 | 0 | **PASS** |
-| E3 decision trace == expected (== full private engine) | 77bae08edb9529bc | 77bae08edb9529bc | **PASS** |
-| E3 rows differing from the private engine run | 0 | 0 | **PASS** |
+| E2 decision trace == the published private-engine trace (expected/) | 1a0529e041a79cb7 | 1a0529e041a79cb7 | **PASS** |
+| E2 rows differing from the published private-engine rows | 0 | 0 | **PASS** |
+| E2 final on-disk gate state == the published private-engine state (8 dirs) | 8/8 | 8/8 | **PASS** |
+| E2b decision trace == the published private-engine trace (expected/) | efa53b246d95e3b6 | efa53b246d95e3b6 | **PASS** |
+| E3 decision trace == the published private-engine trace (expected/) | 77bae08edb9529bc | 77bae08edb9529bc | **PASS** |
+| E3 rows differing from the published private-engine rows | 0 | 0 | **PASS** |
 | E2 failed attempts, NO_LEARNING | 48 | 48 | **PASS** |
 | E2 failed attempts, BOTH_PERSISTENT | 8 | 8 | **PASS** |
 | E2 failed attempts, RESTART_NAIVE (belief kept, gate state lost) | 48 | 48 | **PASS** |
 | E2 HEALTHY_STALE_MEMORY failed / missed | 0 / 0 | 0 / 0 | **PASS** |
 | E2 processes: distinct pids, non-zero exits | 504, 0 | 504, 0 | **PASS** |
+| E2b futility gate alone: slowest recovery after a repair (bound: under one 6 h window) | <= 5 h | 3 h | **PASS** |
+| E2b both gates (as deployed): slowest recovery after a repair (the 6 h bound does NOT hold) | 10 h | 10 h | **PASS** |
 | E3 predictions held | 20/20 | 20/20 | **PASS** |
 | E1 learned credit LOSES to exact retrieval (diff < 0, p < 0.001) | < 0 | -0.0957 (p 0.0000019) | **PASS** |
 | E1 learned credit beats no memory (diff > 0, p < 0.001) | > 0 | 0.0785 (p 0.0000076) | **PASS** |
@@ -27,7 +31,7 @@ Nothing here is typed by hand. Rows files and their SHA-256 are listed in `SHA25
 | E1 rows DECAY == expected | 6a0825519633efa5 | 6a0825519633efa5 | **PASS** |
 | E1 rows DECAY_NOGUARD == expected | 6011618d05dcf77b | 6011618d05dcf77b | **PASS** |
 
-Overall: **PASS** (Node v24.13.0, linux-x64, 2026-12-21T10:05:33.889Z).
+Overall: **PASS** (Node v24.13.0, linux-x64, 2026-12-21T10:41:41.287Z).
 
 ## E2: a learned action gate across 72 fresh processes
 
@@ -60,13 +64,39 @@ HEALTHY_STALE_MEMORY  XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 Claims as measured: failed attempts NO_LEARNING 48 → BOTH_PERSISTENT 8; RESTART_NAIVE 48; HEALTHY_STALE_MEMORY failed 0, missed 0 of 72 runs.
 
-Recovery latency 0 h after the repair at h36 is a coincidence of this schedule (h36 is a probe hour). The bound the code guarantees is the probe window: up to 6 h.
+Recovery 0 h after the repair at h36 is a coincidence of this schedule: h36 falls on a probe hour. E2b below moves the repair hour.
+
+## E2b: repair-hour sweep (added after an independent re-run found an error in the first release)
+
+The first release said recovery after a repair is bounded by one 6 h probe window. That holds for the futility gate alone: slowest recovery **3 h** over repair hours 36, 39, 42, 48, 54. It does **not** hold with both gates on, as deployed: slowest recovery **10 h**, and attempts up to **11 h** apart while broken. Once the calibration gate's scorecard reaches its minimum n = 10, a calibration hold declines the futility gate's probe without spending it. The two waiting periods then add in series: 6 h of futility withholding, then calibration's stretch of opportunities.
+
+| repair hour | arm | first run after repair (h) | missed working hours | failed attempts before repair | longest gap between attempts while broken (h) | timeline |
+|---|---|---|---|---|---|---|
+| 36 | FUTILITY_ONLY | 0 | 0 | 6 | 6 | `X.....X.....X.....X.....X.....X.....XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX` |
+| 36 | CALIBRATION_ONLY | 4 | 4 | 12 | 7 | `XXXXXXXX.....X.....X......X......X......XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX` |
+| 36 | BOTH_PERSISTENT | 0 | 0 | 6 | 6 | `X.....X.....X.....X.....X.....X.....XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX` |
+| 39 | FUTILITY_ONLY | 3 | 3 | 7 | 6 | `X.....X.....X.....X.....X.....X.....X.....XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX` |
+| 39 | CALIBRATION_ONLY | 1 | 1 | 12 | 7 | `XXXXXXXX.....X.....X......X......X......XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX` |
+| 39 | BOTH_PERSISTENT | 3 | 3 | 7 | 6 | `X.....X.....X.....X.....X.....X.....X.....XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX` |
+| 42 | FUTILITY_ONLY | 0 | 0 | 7 | 6 | `X.....X.....X.....X.....X.....X.....X.....XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX` |
+| 42 | CALIBRATION_ONLY | 5 | 5 | 13 | 7 | `XXXXXXXX.....X.....X......X......X......X......XXXXXXXXXXXXXXXXXXXXXXXXX` |
+| 42 | BOTH_PERSISTENT | 0 | 0 | 7 | 6 | `X.....X.....X.....X.....X.....X.....X.....XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX` |
+| 48 | FUTILITY_ONLY | 0 | 0 | 8 | 6 | `X.....X.....X.....X.....X.....X.....X.....X.....XXXXXXXXXXXXXXXXXXXXXXXX` |
+| 48 | CALIBRATION_ONLY | 6 | 6 | 14 | 7 | `XXXXXXXX.....X.....X......X......X......X......X......XXXXXXXXXXXXXXXXXX` |
+| 48 | BOTH_PERSISTENT | 5 | 5 | 8 | 6 | `X.....X.....X.....X.....X.....X.....X.....X..........XXXXXXXXXXXXXXXXXXX` |
+| 54 | FUTILITY_ONLY | 0 | 0 | 9 | 6 | `X.....X.....X.....X.....X.....X.....X.....X.....X.....XXXXXXXXXXXXXXXXXX` |
+| 54 | CALIBRATION_ONLY | 0 | 0 | 14 | 7 | `XXXXXXXX.....X.....X......X......X......X......X......XXXXXXXXXXXXXXXXXX` |
+| 54 | BOTH_PERSISTENT | 10 | 10 | 9 | 11 | `X.....X.....X.....X.....X.....X.....X.....X..........X..........XXXXXXXX` |
 
 ## E3: one remembered failure, matched interventions in fresh processes
 
-Verdict **PASS**: 20/20 predictions held. Negative control: the three unrelated actions ran in every one of the 18 act cycles.
+Verdict **PASS**: 20/20 predictions held.
 
-| arm | prediction tested | target ran | unrelated actions all ran | held |
+Each arm's prediction is its name in the private protocol. This repository cannot prove the predictions were written before the run, and several are near-certain given the code. They are interventions that show WHICH stored record causes the withholding, not surprising forecasts.
+
+Negative control: the three unrelated actions ran in every one of the 18 act cycles.
+
+| arm | prediction tested | engine asked the executor to run the target (a decline counts as asked) | unrelated actions all ran | held |
 |---|---|---|---|---|
 | R1_learn_6_failures | six failures through the engine produce the reliability belief 1/8 | yes | (learn) | PASS |
 | R2_fresh_first_encounter | a fresh process with the belief and no probe on record runs ONE probe, which fails and is persisted | yes | yes | PASS |
@@ -82,12 +112,12 @@ Verdict **PASS**: 20/20 predictions held. Negative control: the three unrelated 
 | V3_BROKEN_AGAIN_runs_and_fails | broken again: it runs once more and fails | yes | yes | PASS |
 | V4_BROKEN_AGAIN_next_process_withholds | next process: suppressed again | no | yes | PASS |
 | M_CONTROLS_INJECTED_020_AND_PIPELINE_0049 | look-alike rows (another action at 0.20, a non-action proxy at 0.049) stop nothing else; target still withheld | no | yes | PASS |
-| N1_PROBE_DUE_EXECUTOR_DECLINES | the executor declines (nothing ran): the probe is NOT spent | yes | yes | PASS |
-| N2_DECLINE_AGAIN_still_probe_due | still due after a second decline | yes | yes | PASS |
+| N1_PROBE_DUE_EXECUTOR_DECLINES | the executor declines (nothing ran): the probe is NOT spent | yes, and it declined | yes | PASS |
+| N2_DECLINE_AGAIN_still_probe_due | still due after a second decline | yes, and it declined | yes | PASS |
 | N3_NEXT_PROCESS_RUNS_AND_FAILS_as_probe | next process runs the probe and it fails | yes | yes | PASS |
 | N4_NEXT_PROCESS_withholds | then withheld | no | yes | PASS |
-| N5_LEARN_6_DECLINES | six declines teach no reliability belief about the action | yes | (learn) | PASS |
-| N6_AFTER_6_DECLINES_fresh | so a fresh process runs it | yes | yes | PASS |
+| N5_LEARN_6_DECLINES | six declines teach no reliability belief about the action | yes, and it declined | (learn) | PASS |
+| N6_AFTER_6_DECLINES_fresh | so a fresh process runs it | yes, and it declined | yes | PASS |
 
 ## E1 (negative result): learned outcome credit vs. exact trajectory retrieval
 

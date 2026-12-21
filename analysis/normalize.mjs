@@ -27,6 +27,7 @@ function probeTrace(ps, atIso) {
 export function normalizeRow(row) {
   const x = row.result ?? {};
   const t = { arm: row.arm, rc: row.rc };
+  if ('repairHour' in row) t.repairHour = row.repairHour;
   if ('hour' in row) t.hour = row.hour;
   if (x.error) { t.error = String(x.error).split('\n')[0].slice(0, 120); return t; }
   t.mode = x.mode;
